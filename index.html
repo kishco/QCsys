@@ -479,6 +479,66 @@ tr.row-recur td{background:rgba(212,103,10,.08);}
 .recur-bar-wrap{flex:1;height:9px;background:var(--gray);border-radius:5px;overflow:hidden;}
 .recur-bar{height:100%;background:linear-gradient(90deg,#f0a35e,#d4670a);border-radius:5px;}
 .recur-row-cnt{flex:0 0 auto;font-size:11px;font-weight:700;color:var(--orange);white-space:nowrap;font-family:'IBM Plex Mono',monospace;}
+/* SQ 전기조립 체크리스트 */
+body.ro-sqcheck #tab-sqcheck .sq-w,body.ro-sqcheck #sqOverlay .sq-w{display:none!important;}
+body.ro-products #tab-products .row-actions,body.ro-products #pdEditBtn{display:none!important;}
+.sq-overall{display:flex;align-items:center;gap:14px;padding:12px 18px;margin-bottom:14px;}
+.sq-overall-lbl{font-size:12px;font-weight:700;color:var(--navy);white-space:nowrap;}
+.sq-overall-pct{font-family:'IBM Plex Mono',monospace;font-weight:800;font-size:18px;color:var(--navy);min-width:52px;text-align:right;}
+.sq-bar{display:flex;flex:1;height:10px;border-radius:5px;overflow:hidden;background:var(--gray2);}
+.sq-bar.big{height:16px;border-radius:8px;}
+.sq-bar i{display:block;height:100%;}
+.sq-bar .b-done{background:var(--green);}
+.sq-bar .b-wip{background:#e8a33d;}
+.sq-panels{display:grid;grid-template-columns:1.15fr 1fr;gap:16px;margin-bottom:16px;}
+@media(max-width:1100px){.sq-panels{grid-template-columns:1fr;}}
+.sq-panel{padding:14px 16px;overflow:visible;}
+.sq-panel-hd{font-size:13px;font-weight:700;color:var(--navy);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;}
+.sq-panel-hd span{font-size:11px;color:var(--text3);font-weight:500;}
+.sq-srow{display:grid;grid-template-columns:128px 1fr 44px;align-items:center;gap:4px 10px;padding:7px 9px;border-radius:7px;cursor:pointer;font-size:12px;}
+.sq-srow:hover{background:var(--gray);}
+.sq-srow.active{background:var(--blue-light);box-shadow:inset 3px 0 0 var(--blue);}
+.sq-sname{font-weight:700;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.sq-srate{font-weight:800;text-align:right;font-family:'IBM Plex Mono',monospace;color:var(--navy);}
+.sq-snum{grid-column:2/4;font-size:11px;color:var(--text2);white-space:nowrap;}
+.sq-snum .g{color:var(--green);font-weight:700;}.sq-snum .o{color:var(--orange);font-weight:700;}.sq-snum .r{color:var(--red);font-weight:800;}
+.sq-chips{display:flex;gap:6px;flex-wrap:wrap;}
+.sq-chip{padding:6px 13px;border-radius:20px;border:1.5px solid var(--border);background:var(--surface);font-size:12.5px;font-weight:600;color:var(--text2);cursor:pointer;font-family:inherit;}
+.sq-chip:hover{border-color:var(--blue);}
+.sq-chip.active{background:var(--navy);border-color:var(--navy);color:#fff;}
+.sq-chip small{opacity:.75;margin-left:5px;font-family:'IBM Plex Mono',monospace;font-size:11px;}
+.sq-chk{display:flex;align-items:center;gap:5px;font-size:12.5px;color:var(--text2);cursor:pointer;white-space:nowrap;}
+.sq-chk input{width:15px;height:15px;cursor:pointer;}
+.sq-bulk{display:flex;align-items:center;gap:9px;flex-wrap:wrap;background:var(--blue-light);border:1px solid #aad3ee;border-radius:9px;padding:9px 13px;margin-bottom:12px;font-size:12.5px;color:var(--text2);}
+.sq-bulk b{color:var(--navy);}
+.sq-table{min-width:1180px;}
+.sq-table td{vertical-align:top;}
+.sq-table tr.sq-grp td{background:#e9eef4;text-align:left;font-weight:700;color:var(--navy);font-size:12.5px;padding:8px 12px;border-top:2px solid #cfd8e3;}
+.sq-table tr.sq-grp:hover td{background:#e9eef4;}
+.sq-gno{display:inline-block;background:var(--navy);color:#fff;border-radius:5px;padding:1px 8px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;margin-right:8px;}
+.sq-gcnt{float:right;font-weight:600;font-size:11.5px;color:var(--text2);}
+.sq-table td.sq-no{font-family:'IBM Plex Mono',monospace;font-size:11.5px;font-weight:700;color:var(--blue);white-space:nowrap;}
+.sq-table td.sq-detail{text-align:left;cursor:pointer;line-height:1.55;}
+.sq-d{white-space:pre-line;font-size:12.5px;color:var(--text);max-height:7.8em;overflow:hidden;}
+.sq-ev{font-size:11px;color:var(--text3);margin-top:4px;}
+.sq-imp{color:var(--orange);font-size:11px;margin-right:4px;letter-spacing:-1px;}
+.sq-co{font-size:10.5px;color:var(--text3);margin-top:3px;}
+.sq-in{width:100%;padding:5px 6px;border:1px solid var(--border);border-radius:6px;font-family:'Noto Sans KR',sans-serif;font-size:12px;color:var(--text);background:var(--surface);outline:none;}
+.sq-in:focus{border-color:var(--blue);box-shadow:0 0 0 2px rgba(29,111,164,.12);}
+.sq-in:disabled{background:var(--gray);color:var(--text2);}
+select.sq-st{font-weight:700;}
+select.sq-st.s-done{background:var(--green-light);color:var(--green);border-color:#a8d8bc;}
+select.sq-st.s-wip{background:var(--orange-light);color:var(--orange);border-color:#f5c89a;}
+select.sq-st.s-todo{background:#f3f4f6;color:var(--text2);}
+select.sq-st.s-na{background:#fff;color:var(--text3);font-weight:500;}
+.sq-dd{display:block;font-size:10.5px;font-weight:700;margin-top:3px;font-family:'IBM Plex Mono',monospace;}
+.sq-dd.over{color:var(--red);}.sq-dd.soon{color:var(--orange);}.sq-dd.ok{color:var(--text3);font-weight:500;}
+.sq-note{display:block;font-size:11.5px;color:var(--text2);text-align:left;max-height:4.6em;overflow:hidden;line-height:1.5;white-space:pre-line;}
+tr.sq-na td .sq-d,tr.sq-na td .sq-ev{opacity:.5;}
+tr.sq-done td.sq-detail .sq-d{color:var(--text2);}
+.sq-infobox{background:var(--gray);border-radius:9px;padding:11px 14px;margin-bottom:14px;font-size:12.5px;line-height:1.65;color:var(--text);}
+.sq-infobox .t{font-weight:800;color:var(--navy);}
+.sq-infobox .d{white-space:pre-line;color:var(--text2);margin-top:6px;font-size:12px;}
 </style>
 </head>
 <body>
@@ -562,6 +622,7 @@ tr.row-recur td{background:rgba(212,103,10,.08);}
         <button class="tab-btn" data-tab="report" id="reportTabBtn" style="display:none"><span>📝</span> 일일업무보고</button>
       </div>
     </div>
+    <button class="tab-btn" data-tab="sqcheck"><span>✅</span> SQ 전기조립 체크리스트</button>
   </nav>
   <div class="topbar-right">
     <div class="sync-badge"><span class="sync-dot" id="syncDot"></span><span id="syncLabel">연결중...</span></div>
@@ -944,6 +1005,96 @@ tr.row-recur td{background:rgba(212,103,10,.08);}
     </table>
   </div>
   <div id="slcPager" class="pager"></div>
+</div>
+
+<!-- TAB: SQ 전기조립 체크리스트 -->
+<div class="tab-content" id="tab-sqcheck">
+  <div class="sec-header">
+    <div class="sec-title"><div class="sec-title-dot" style="background:var(--green)"></div>SQ 전기조립(복합) 체크리스트 <span class="sec-count" id="sqCount">0건</span></div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <span style="font-size:11.5px;color:var(--text3)">수정 권한 : 품질팀 · 개발팀 · CFT</span>
+      <button class="btn btn-ghost btn-sm" id="sqExportBtn">📥 엑셀 내보내기</button>
+      <button class="btn btn-primary sq-w" id="sqAddBtn">＋ 항목 추가</button>
+    </div>
+  </div>
+  <div class="dash-grid" style="margin-bottom:14px">
+    <div class="kpi-card c-blue"><div class="kpi-icon">📋</div><div class="kpi-label">대상 항목</div><div class="kpi-value" id="sqKpiTotal">0</div><div class="kpi-sub" id="sqKpiTotalSub">해당없음 제외</div></div>
+    <div class="kpi-card c-green"><div class="kpi-icon">✅</div><div class="kpi-label">완료</div><div class="kpi-value" id="sqKpiDone">0</div><div class="kpi-sub" id="sqKpiRate">완료율 0%</div></div>
+    <div class="kpi-card c-orange"><div class="kpi-icon">⏳</div><div class="kpi-label">진행중</div><div class="kpi-value" id="sqKpiWip">0</div><div class="kpi-sub">조치 진행</div></div>
+    <div class="kpi-card c-purple"><div class="kpi-icon">⬜</div><div class="kpi-label">미완료</div><div class="kpi-value" id="sqKpiTodo">0</div><div class="kpi-sub" id="sqKpiTodoSub">일정 미입력 0건</div></div>
+    <div class="kpi-card c-red"><div class="kpi-icon">⏰</div><div class="kpi-label">기한 초과</div><div class="kpi-value" id="sqKpiOver">0</div><div class="kpi-sub">목표일 경과 · 미완료</div></div>
+  </div>
+  <div class="card sq-overall">
+    <div class="sq-overall-lbl">전체 진행률</div>
+    <div class="sq-bar big" id="sqOverallBar"></div>
+    <div class="sq-overall-pct" id="sqOverallPct">0%</div>
+  </div>
+  <div class="sq-panels">
+    <div class="card sq-panel">
+      <div class="sq-panel-hd">🏢 부서별 진행 현황 <span>클릭하면 해당 부서 항목만 표시</span></div>
+      <div id="sqDeptStat"></div>
+    </div>
+    <div class="card sq-panel">
+      <div class="sq-panel-hd">📚 SQ 분류별 진행 현황 <span>클릭하면 해당 분류만 표시</span></div>
+      <div id="sqCatStat"></div>
+    </div>
+  </div>
+  <div class="history-toolbar" style="margin-bottom:8px"><div class="sq-chips" id="sqDeptChips"></div></div>
+  <div class="history-toolbar">
+    <select class="filter-sel" id="sqFilterCat"></select>
+    <select class="filter-sel" id="sqFilterStatus"><option value="">전체 상태</option><option>미완료</option><option>진행중</option><option>완료</option><option>해당없음</option></select>
+    <input class="filter-input" id="sqSearch" placeholder="🔍 항목·담당자·증빙 검색" style="width:210px"/>
+    <label class="sq-chk"><input type="checkbox" id="sqOnlyOver"/> 기한 초과만</label>
+    <label class="sq-chk"><input type="checkbox" id="sqOnlyMine"/> 내 담당만</label>
+    <button class="btn btn-ghost btn-sm" id="sqResetFilter">필터 초기화</button>
+    <span id="sqShown" style="font-size:12px;color:var(--text3);margin-left:auto"></span>
+  </div>
+  <div class="sq-bulk sq-w" id="sqBulk" style="display:none">
+    <b id="sqBulkLabel"></b>
+    <span>표시된 항목 중 <u>비어 있는 칸만</u> 일괄 입력 →</span>
+    <input class="filter-input" id="sqBulkOwner" list="sqOwnerList" placeholder="담당자" style="width:120px"/>
+    <input class="filter-input" type="date" id="sqBulkDue" style="width:145px"/>
+    <button class="btn btn-blue btn-sm" id="sqBulkApply">일괄 적용</button>
+  </div>
+  <div class="history-table-wrap">
+    <table class="history-table sq-table">
+      <thead><tr>
+        <th style="width:64px">SQ항목</th><th>요구사항(세부항목) · 점검항목</th><th style="width:118px">담당부서</th><th style="width:104px">담당자</th>
+        <th style="width:150px">일정(목표일)</th><th style="width:98px">상태</th><th style="width:170px">비고</th><th style="width:50px">관리</th>
+      </tr></thead>
+      <tbody id="sqBody"><tr><td colspan="8"><div class="history-empty"><div class="history-empty-icon">✅</div>불러오는 중...</div></td></tr></tbody>
+    </table>
+  </div>
+  <datalist id="sqOwnerList"></datalist>
+</div>
+
+<!-- SQ 체크리스트 항목 모달 -->
+<div class="overlay" id="sqOverlay">
+  <div class="modal" style="width:740px">
+    <div class="modal-hdr"><span class="modal-hdr-title" id="sqModalTitle">체크리스트 항목</span><button class="modal-close-btn" id="closeSqModal">✕</button></div>
+    <div class="modal-body">
+      <div id="sqInfo"></div>
+      <div id="sqSrcRow" style="display:grid;grid-template-columns:1fr 2fr;gap:12px;margin-bottom:12px">
+        <div class="form-group"><label class="form-label">구분</label><select class="form-select" id="sqSrc"><option value="c">공통 요구사항</option><option value="k">KIL ASSY 조치항목</option></select></div>
+        <div class="form-group"><label class="form-label">SQ 항목</label><select class="form-select" id="sqSqSel"></select><input class="form-input" id="sqSqTxt" placeholder="평가서 항목 (예: 1_2)" style="display:none"/></div>
+      </div>
+      <div class="form-group" style="margin-bottom:12px"><label class="form-label">요구사항 / 조치 항목 *</label><textarea class="form-textarea" id="sqDetail" style="min-height:90px"></textarea></div>
+      <div class="form-group" style="margin-bottom:12px"><label class="form-label">점검항목 / 준비 증빙자료</label><input class="form-input" id="sqEv"/></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:12px">
+        <div class="form-group"><label class="form-label">담당부서</label><select class="form-select" id="sqDept"></select></div>
+        <div class="form-group"><label class="form-label">협조부서</label><input class="form-input" id="sqCo" placeholder="예: 품질팀"/></div>
+        <div class="form-group"><label class="form-label">담당자</label><input class="form-input" id="sqOwner" list="sqOwnerList" placeholder="담당자"/></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:12px">
+        <div class="form-group"><label class="form-label">일정 (목표일)</label><input class="form-input" type="date" id="sqDue"/></div>
+        <div class="form-group"><label class="form-label">진행상태</label><select class="form-select" id="sqStatus"><option>미완료</option><option>진행중</option><option>완료</option><option>해당없음</option></select></div>
+        <div class="form-group"><label class="form-label">완료일</label><input class="form-input" type="date" id="sqDoneDate"/></div>
+      </div>
+      <div class="form-group"><label class="form-label">결과 / 비고</label><textarea class="form-textarea" id="sqNote" style="min-height:60px" placeholder="조치 결과, 증빙 위치, 특이사항"></textarea></div>
+      <div id="sqMeta" style="font-size:11px;color:var(--text3);margin-top:8px;text-align:right"></div>
+    </div>
+    <div class="modal-footer"><button class="btn btn-danger" id="sqDeleteBtn" style="margin-right:auto;display:none">🗑 삭제</button><button class="btn btn-ghost" id="cancelSqModal">닫기</button><button class="btn btn-primary sq-w" id="saveSqBtn">💾 저장</button></div>
+  </div>
 </div>
 
 <!-- TAB: 업무일지 -->
@@ -1423,6 +1574,7 @@ document.querySelectorAll('.tab-btn').forEach(btn=>{
     if(btn.dataset.tab==='report')renderReport();
     if(btn.dataset.tab==='transfer')renderTransfers();
     if(btn.dataset.tab==='request')renderRequests();
+    if(btn.dataset.tab==='sqcheck')renderSqCheck();
   });
 });
 
@@ -1456,6 +1608,7 @@ function startListeners(){
   onValue(ref(db,'reportSubmits'),snap=>{reportSubmits=snap.val()||{};if(typeof renderReport==='function')renderReport();},()=>{});
   onValue(ref(db,'transfers'),snap=>{const v=snap.val()||{};transferData=v?Object.values(v):[];if(typeof renderTransfers==='function')renderTransfers();},()=>setSyncStatus('err'));
   onValue(ref(db,'requests'),snap=>{const v=snap.val()||{};requestData=v?Object.values(v):[];if(typeof renderRequests==='function')renderRequests();if(typeof refreshNotifs==='function')refreshNotifs();},()=>setSyncStatus('err'));
+  onValue(ref(db,'sqCheck'),snap=>{sqOverrides=snap.val()||{};sqLoaded=true;renderSqCheck();},()=>setSyncStatus('err'));
   onValue(ref(db,'schedulerMeta'),snap=>{
     const v=snap.val()||{};
     calState.title=v.title||'';unifiedMigrated=!!v.migrated;
@@ -1756,7 +1909,7 @@ function renderCalendar(){
 }
 
 function openAddModal(ds){
-  if(!canWrite('scheduler')){showToast('열람 권한만 있습니다 (개발팀)');return;}
+  if(!canWrite('scheduler')){showToast('열람 권한만 있습니다');return;}
   document.getElementById('addModalTitle').textContent='일정 추가';
   document.getElementById('taskTitle').value='';document.getElementById('taskNote').value='';document.getElementById('taskTime').value='';
   document.getElementById('taskDate').value=ds||dateKey(calState.year,calState.month,new Date().getDate());
@@ -1766,14 +1919,14 @@ function openAddModal(ds){
   setTimeout(()=>document.getElementById('taskTitle').focus(),100);
 }
 function closeAddModal(){document.getElementById('addOverlay').classList.remove('open');}
-document.getElementById('openAddBtn').addEventListener('click',()=>{if(!canWrite('scheduler')){showToast('열람 권한만 있습니다 (개발팀)');return;}openAddModal();});
+document.getElementById('openAddBtn').addEventListener('click',()=>{if(!canWrite('scheduler')){showToast('열람 권한만 있습니다');return;}openAddModal();});
 document.getElementById('resetTasksBtn').addEventListener('click',resetUnifiedTasks);
 document.getElementById('closeAddBtn').addEventListener('click',closeAddModal);
 document.getElementById('cancelAddBtn').addEventListener('click',closeAddModal);
 document.querySelectorAll('.cat-btn').forEach(btn=>{btn.addEventListener('click',()=>{selectedCat=parseInt(btn.dataset.cat);document.querySelectorAll('.cat-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');});});
 
 document.getElementById('submitTaskBtn').addEventListener('click',async()=>{
-  if(!canWrite('scheduler')){showToast('열람 권한만 있습니다 (개발팀)');return;}
+  if(!canWrite('scheduler')){showToast('열람 권한만 있습니다');return;}
   const title=document.getElementById('taskTitle').value.trim(),date=document.getElementById('taskDate').value;
   if(!title||!date){alert('제목과 날짜를 입력해주세요.');return;}
   const prev=editingTaskId?taskStore.find(t=>t.id===editingTaskId):null;
@@ -1788,7 +1941,7 @@ document.getElementById('submitTaskBtn').addEventListener('click',async()=>{
   await saveTask(task);closeAddModal();if(detailDate===date)openDetail(date);showToast('저장되었습니다 ✓');
 });
 window.toggleTaskDone=async function(id){
-  if(!canWrite('scheduler')){showToast('열람 권한만 있습니다 (개발팀)');return;}
+  if(!canWrite('scheduler')){showToast('열람 권한만 있습니다');return;}
   const t=taskStore.find(x=>x.id===id);if(!t)return;
   const done=t.status!=='done';
   await saveTask({...t,status:done?'done':'wip',doneDate:done?(detailDate||new Date().toISOString().slice(0,10)):'',updatedAt:Date.now()});
@@ -1808,7 +1961,7 @@ function openDetail(ds){
     item.innerHTML=`<div class="task-list-cat cc${t.cat||1}"></div><div class="task-list-title${t.important?' imp':''}" style="${done?'text-decoration:line-through;color:var(--text3)':''}">${done?'✓ ':''}${t.important?'⭐ ':''}${t.title}</div>${t.note?`<div class="task-list-note">${t.note.replace(/\n/g,'<br>')}</div>`:''}<div class="task-list-footer"><span class="task-list-time">${t.time||'시간 미정'}${who?` · ${who}`:''}${done&&t.doneDate?` · 완료 ${t.doneDate}`:''}</span><div style="display:flex;gap:4px"><button class="task-del-btn" style="color:${done?'var(--text3)':'var(--green)'}" data-done="${t.id}">${done?'되돌리기':'완료'}</button><button class="task-del-btn" style="color:var(--accent2)" data-edit="${t.id}">수정</button><button class="task-del-btn" data-del="${t.id}">삭제</button></div></div>`;
     item.querySelector('[data-done]').addEventListener('click',()=>toggleTaskDone(t.id));
     item.querySelector('[data-edit]').addEventListener('click',()=>{
-      if(!canWrite('scheduler')){showToast('열람 권한만 있습니다 (개발팀)');return;}
+      if(!canWrite('scheduler')){showToast('열람 권한만 있습니다');return;}
       closeDetail();editingTaskId=t.id;
       document.getElementById('addModalTitle').textContent='일정 수정';
       document.getElementById('taskTitle').value=t.title;document.getElementById('taskDate').value=t.date;
@@ -1818,7 +1971,7 @@ function openDetail(ds){
       document.getElementById('addOverlay').classList.add('open');
     });
     item.querySelector('[data-del]').addEventListener('click',async()=>{
-      if(!canWrite('scheduler')){showToast('열람 권한만 있습니다 (개발팀)');return;}
+      if(!canWrite('scheduler')){showToast('열람 권한만 있습니다');return;}
       if(!await confirmModal('이 일정을 삭제하시겠습니까?'))return;
       await deleteTaskDb(t.id);openDetail(ds);showToast('삭제되었습니다');
     });
@@ -1851,7 +2004,7 @@ function showMV(){document.getElementById('meetingPlaceholder').style.display='n
 function showMP(){document.getElementById('meetingView').style.display='none';document.getElementById('meetingEditor').style.display='none';document.getElementById('meetingPlaceholder').style.display='block';}
 
 document.getElementById('newMeetingBtn').addEventListener('click',()=>{
-  if(!canWrite('meeting')){showToast('열람 권한만 있습니다 (개발팀)');return;}
+  if(!canWrite('meeting')){showToast('열람 권한만 있습니다');return;}
   editingMId=null;activeMId=null;renderMeetingList();
   document.getElementById('mDate').value=new Date().toISOString().slice(0,10);
   ['mTitle','mPlace','mDept','mNum','mAuthor','mAttendees','mRemarks'].forEach(id=>document.getElementById(id).value='');
@@ -2091,7 +2244,7 @@ window.toggleClose=async function(id,ns){
 };
 
 document.getElementById('addHistoryBtn').addEventListener('click',()=>{
-  if(!canWrite('history')){showToast('열람 권한만 있습니다 (개발팀)');return;}
+  if(!canWrite('history')){showToast('열람 권한만 있습니다');return;}
   editingHId=null;document.getElementById('historyModalTitle').textContent='불량 이력 등록';clearHistoryForm();document.getElementById('historyOverlay').classList.add('open');
 });
 function clearHistoryForm(){
@@ -2300,7 +2453,7 @@ window.openDetailView=function(id){
 function closeDetailModal(){document.getElementById('defectDetailOverlay').classList.remove('open');}
 document.getElementById('closeDetailModal').addEventListener('click',closeDetailModal);
 document.getElementById('detailCloseBtn').addEventListener('click',closeDetailModal);
-document.getElementById('detailEditBtn').addEventListener('click',()=>{if(!canWrite('history')){showToast('열람 권한만 있습니다 (개발팀)');return;}if(detailViewId){closeDetailModal();editHist(detailViewId);}});
+document.getElementById('detailEditBtn').addEventListener('click',()=>{if(!canWrite('history')){showToast('열람 권한만 있습니다');return;}if(detailViewId){closeDetailModal();editHist(detailViewId);}});
 document.getElementById('detailPdfBtn').addEventListener('click',()=>{if(detailViewId)printCorrectiveReport(detailViewId);});
 document.getElementById('detailPptBtn').addEventListener('click',()=>{if(detailViewId)exportPptxReport(detailViewId);});
 
@@ -2866,7 +3019,7 @@ function closeSlcRoundsModal(){document.getElementById('slcRoundsOverlay').class
 document.getElementById('closeSlcRoundsModal').addEventListener('click',closeSlcRoundsModal);
 document.getElementById('cancelSlcRoundsModal').addEventListener('click',closeSlcRoundsModal);
 document.getElementById('saveSlcRoundsBtn').addEventListener('click',async()=>{
-  if(!canWrite('slc')){showToast('열람 권한만 있습니다 (개발팀)');return;}
+  if(!canWrite('slc')){showToast('열람 권한만 있습니다');return;}
   const s=slcData.find(x=>x.id===slcRoundsId);if(!s)return;
   const rounds=slcRounds.map(r=>({prodDate:r.prodDate||'',inspDate:r.inspDate||'',shipDate:r.shipDate||'',sample:parseInt(r.sample)||0,defect:parseInt(r.defect)||0})).filter(r=>r.sample>0||r.defect>0||r.prodDate||r.inspDate||r.shipDate);
   const total=rounds.reduce((a,r)=>a+r.sample,0);
@@ -2891,7 +3044,7 @@ function clearSlcForm(){
 }
 function openSlcModal(){document.getElementById('slcOverlay').classList.add('open');}
 function closeSlcModal(){document.getElementById('slcOverlay').classList.remove('open');}
-document.getElementById('slcAddBtn').addEventListener('click',()=>{if(!canWrite('slc')){showToast('열람 권한만 있습니다 (개발팀)');return;}editingSlcId=null;document.getElementById('slcModalTitle').textContent='SLC 품목 등록';clearSlcForm();openSlcModal();});
+document.getElementById('slcAddBtn').addEventListener('click',()=>{if(!canWrite('slc')){showToast('열람 권한만 있습니다');return;}editingSlcId=null;document.getElementById('slcModalTitle').textContent='SLC 품목 등록';clearSlcForm();openSlcModal();});
 document.getElementById('closeSlcModal').addEventListener('click',closeSlcModal);
 document.getElementById('cancelSlcModal').addEventListener('click',closeSlcModal);
 
@@ -3002,6 +3155,354 @@ document.getElementById('slcImportInput').addEventListener('change',function(e){
 });
 
 // ━━━━━━━━━━━━━━━━━
+// SQ 전기조립 체크리스트
+//  - 기준 데이터(SQ_SEED): ① SQ 업종 공통 요구사항(교육 교재 스캔본 1-1~5-12)  ② KIL ASSY 준비 체크리스트 Rev.1 조치항목
+//  - DB(sqCheck/{id})에는 변경분(담당부서·담당자·일정·상태·비고 등)과 추가 항목만 저장
+// ━━━━━━━━━━━━━━━━━
+const SQ_SEED=[{"id":"c001","src":"c","sq":"1-1","detail":"표준류(관리계획서, 작업표준서, 설비일상점검표 등)와 실제공정 일치성 확인 [관리 분담 등]","dept":"품질팀","ev":"관리계획서 / 작업표준서 / 설비일상점검표 / 표준류(도면) 일치성 점검표"},{"id":"c002","src":"c","sq":"1-1","detail":"고객과 협의된 검사협정서/검사기준서 기준과 실제 업무절차 일치성","dept":"품질팀","ev":"검사협정서 / 검사기준서 / 공정검사 체크시트 / 출하검사 성적서 / 정기 신뢰성 시험성적서"},{"id":"c003","src":"c","sq":"1-1","detail":"공정 FMEA 작성 및 주요 품질 문서 내용과 연계상태 확인","dept":"품질팀","ev":"FMEA / 관리계획서 / 작업표준서 / 검사기준서"},{"id":"c004","src":"c","sq":"1-1","detail":"주요 표준류(작업표준서 등) 현장 내 게시 상태","dept":"생산관리","ev":"작업표준서 게시 상태"},{"id":"c005","src":"c","sq":"1-1","detail":"관리계획서 및 현장 내 표준류 중요공정/안전 보안공정 식별표시 관리","dept":"품질팀","ev":"관리계획서 / 작업표준서 / 중요·보안공정 식별"},{"id":"c006","src":"c","sq":"1-1","detail":"신규/임시작업자 공정투입 전 업무 R&R 명확화, 단계별 작업표준서 게시 및 전문용어 사용 지양","dept":"제조(조립)","ev":"작업표준서 / 업무 R&R / 신규 작업자"},{"id":"c007","src":"c","sq":"1-1","detail":"공정 내 사용되는 설비 및 부자재 등은 사전 검증을 통해 표준류 반영되어야 하며 미승인 설비 및 부자재 사용 금지\nex) 조립성 확보를 위한 미승인 열풍기 및 윤활재 사용 등\n※ 승인이력 대장(승인일자, 승인자, 검증근거 등) 및 현장 게시여부 확인","dept":"생산관리","ev":"도면 / 작업표준서 / 관리계획서"},{"id":"c008","src":"c","sq":"1-2","detail":"설비 가동중단 발생 시 설비점검 절차 수립 및 준수상태\n※ 계획 : 가동중단 시간별/사유별 점검절차 수립 및 이행\n   비계획 : 이상발생 가동중단 발생 시 설비 점검 지침, 생산 중인 제품에 대한 품질 보증 업무절차 수립 및 이행","dept":"생산관리","ev":"설비 가동 중단 후 재가동 시에 대한 업무 절차"},{"id":"c009","src":"c","sq":"1-2","detail":"설비중단/이상 발생 시(툴교환 포함) 직전 생산품 이상유무 검사 및 설비이상 조치 후 초품 이상유무 검사 및 기록관리\n(설비중단/이상 발생 시 또는 설비이상 조치 중 생산부품 불량으로 폐기 및 수량 이력관리)","dept":"제조(조립)","ev":"가동중단 후 재가동 시 관리대장"},{"id":"c010","src":"c","sq":"1-2","detail":"비계획 가동중단 발생 시 전/후 생산제품에 대한 LOT 구분 관리방안 수립 및 식별관리 실시","dept":"생산관리","ev":"가동중단 후 재가동 시 관리대장"},{"id":"c011","src":"c","sq":"1-2","detail":"로봇/자동화설비 이상 발생 시 작업자의 공정조건(파라메터, 티칭) 임의변경 금지 및 공정조건 변경에 따른 부품품질 검증 필요","dept":"생산관리","ev":"시건장치"},{"id":"c012","src":"c","sq":"1-2","detail":"SMT Screen Print 재가동 시 공정관리 기준 수립 및 준수상태\n- Screen Print 공정 정지(30분 이상) 후 재가동 시 : 메탈마스크 자동세척, 솔더페이스트는 재교반 후 사용, PCB에 랩을 감싸서 사전 인쇄 3회 실시\n- 비가동 상태 점검 후 사전 생산 시 초품 SPI 검사 실시 (Volume, Area, Height 수치 확인 및 기록 관리)\n- SMT 라인 정체 발생 시 1시간 이내 정체는 후속 공정 진행 / 1시간 이상 정체 시에는 전 제품 폐기 처리","dept":"생산관리","status":"해당없음","note":"SMT 공정 없음 (KIL ASSY 조립라인)"},{"id":"c013","src":"c","sq":"1-3","detail":"작업표준서, 설비일상점검 기준표, 작업일보 등 외국인 배치공정 표준류 현지어 번역 게시상태\n: 부적합 처리절차 및 중요 품질문제 개선 사례 등 품질의식 강화목적 표준류 번역 게시 (추가 관리 시 우수)\n※ 해당공정 외국인작업자 주요 표준류 교육 및 내용 숙지 시 현지어 번역게시 불필요(현장확인 필요)","dept":"제조(조립)","ev":"작업표준서(모국어) / 검사기준서(모국어) / 부적합품 처리 절차 / 설비 일상 점검 기준표(체크시트) / 작업일보","status":"해당없음","note":"KIL ASSY 조립라인 외국인 작업자 없음"},{"id":"c014","src":"c","sq":"1-4","detail":"교대 작업 시 일상점검, 자주검사 및 순회검사 관리기준 수립 및 관리상태","dept":"품질팀","ev":"취약시간대 관리기준 / 취약시간대 점검 체크시트"},{"id":"c015","src":"c","sq":"1-4","detail":"교대 작업 시 공정 Issue 사항 전달 여부\n※ 초/종품 검사는 필수, 중품은 선택사항으로 자율적 기준 수립 필요, 중품검사 미진행도 가능. 단, 생산 LOT가 장기적일 경우 최소 1회/shift 검사 진행 필요\n※ 인원 부족으로 야간 검사요원 미 투입 시 야간 생산품 검증 프로세스 수립 (야간 작업 초종 생산품 익일 주간 검사인원 출근 시 검사 등)","dept":"제조(조립)","ev":"업무 교대일지 / 초중종품 체크시트"},{"id":"c016","src":"c","sq":"2-1","detail":"검사협정서/기준서 체결상태 (사급품은 1차 협력사가 체결한 검사협정서 사본 접수 및 동일 시료/주기로 검사 실시 필요)\n→ 검사협정 체결이 어려울 시 검사기준서 수립으로 대체 (예: 대기업 공급 원재료, 도금업종 등)","dept":"품질팀","ev":"검사협정서 / 검사기준서 / 수입검사 기준서"},{"id":"c017","src":"c","sq":"2-1","detail":"외주품 입고 시 외주사 출하성적서 접수 및 수입검사 실측값 비교 검증 여부","dept":"품질팀","ev":"검사 성적서"},{"id":"c018","src":"c","sq":"2-1","detail":"원재료 M/SHEET 접수 시 물성 및 화학조성비 합/부 판단기준 명확화 수립","dept":"품질팀","ev":"원재료 M/SHEET / MS-SPEC / 주요 물성 추이도 관리"},{"id":"c019","src":"c","sq":"2-1","detail":"입고 LOT와 출하검사 성적서 내 LOT 일치성 확보여부 (원소재의 경우 M/SHEET 내 검사시료 LOT 일치성)","dept":"품질팀","ev":"검사성적서 / 검사기준서"},{"id":"c020","src":"c","sq":"2-1","detail":"검사협정서/기준서에 준한 일상검사/정기검사 실시상태","dept":"품질팀","ev":"검사협정서 / 검사기준서 / 검사성적서 / 정기 신뢰성 시험 성적서"},{"id":"c021","src":"c","sq":"2-1","detail":"용기/포장 적정성 (필요 시 제전 비닐/박스, 이물질 유입 방지, 제품 간 간섭 방지, 물류 이동 시 제품 훼손 방지, 사양 식별, 오조립 방지, 체결부 좌면 상태, 취급 용이성) 및 습동부/매칭부 단품 치수검사 상태","dept":"품질팀","ev":"포장사양서"},{"id":"c022","src":"c","sq":"2-1","detail":"다 CAVITY 제품의 경우 CAVITY별 검사 기준 수립 및 준수 상태\n※ 점검기준은 CAVITY 총 수량 고려 합리적인 점검주기 설정(일상/정기) 및 이행 필요\n예) 일상 : 10 캐비티↓ 전 캐비티 검사 / 11 캐비티↑ 홀수일 Lot 홀수 캐비티·짝수일 Lot 짝수 캐비티 검사, 정기 : 전 캐비티 검사","dept":"품질팀","ev":"검사협정서 / 검사기준서 / 수입검사 표준서"},{"id":"c023","src":"c","sq":"2-2","detail":"외주품 입고 시 수입검사 마스터 관리 대장 작성을 통한 검사 누락 예방","dept":"품질팀","ev":"수입검사 마스터 관리대장"},{"id":"c024","src":"c","sq":"2-2","detail":"수입검사 실시 전 외주품/원재료 입고처리 안 되도록 업무 프로세스 수립\n(검사 대기 → 수입검사 → 검사 승인(식별 표시) → 입고 처리)","dept":"품질팀","ev":"수입검사 업무 프로세스"},{"id":"c025","src":"c","sq":"2-2","detail":"수입검사 완료품 식별 프로세스 수립 (합격도장 등)","dept":"품질팀","ev":"합격 식별관리 (합격도장, 부품 식별표)"},{"id":"c026","src":"c","sq":"2-3","detail":"외주품/완성품 외관 합/부 판별용 한도견본 운영","dept":"품질팀","ev":"한도견본 관리대장"},{"id":"c027","src":"c","sq":"2-3","detail":"설비 유효성 확보용 한도견본 또는 셋팅 마스터지그 제작관리 (시업 시 마스터 이용한 설비 유효성 검증 실시)","dept":"품질팀","ev":"양품 마스터 / 불량 마스터"},{"id":"c028","src":"c","sq":"2-3","detail":"검사기 신뢰도 확인을 위한 양/불 마스터 설정기준 및 관리상태","dept":"품질팀"},{"id":"c029","src":"c","sq":"2-3","detail":"한도견본의 변색, 변형, 녹 발생 등으로 실제 견본품 운영이 어려울 경우 외관검사기준서로 대체 가능","dept":"품질팀","ev":"한도견본 관리대장"},{"id":"c030","src":"c","sq":"2-3","detail":"목시검사(확대경) 한도견본 비치, 관리 및 이력관리","dept":"품질팀","ev":"관리계획서 / 외관 검사 기준서"},{"id":"c031","src":"c","sq":"2-4","detail":"정기 시험 성적서 신뢰도 확보\n(성적서 시험 전/후 사진 첨부, 제조 LOT 표기, 사진 내 시험 날짜표시, 계측기 전산 연동 시 원본데이터 저장관리 등)","dept":"품질팀","ev":"정기신뢰성 시험성적서 / 측정데이터 저장 관리(예: 3차원, 경도 시험)"},{"id":"c032","src":"c","sq":"2-4","detail":"환경규제(중금속) 정기시험 실시상태 : 검사협정 체결기준 시험결과 증빙관리 상태\n(시험장비 보유 시 자체 성적서 인정, 미보유 시 1차사 또는 공인기관 의뢰 가능)","dept":"품질팀","ev":"정기신뢰성 시험 계획 대비 실적 / 시험 성적서"},{"id":"c033","src":"c","sq":"2-5","detail":"검사협정 체결기준 시험항목 자체시험 가능한 계측장비 보유상태 (정기 신뢰성 항목별 계측기 지정 및 준수 필요)\n※ 고가 계측기 등 자체검증 불가능 시험 항목의 경우 1차 협력사 또는 공인기관 시험 인정(예: 3차원 측정기, 성분분석기 등)되나 시험결과 접수 및 이상발생 여부 검토 필요","dept":"품질팀","ev":"계측기 관리대장 / 검사협정서"},{"id":"c034","src":"c","sq":"2-5","detail":"계측기 검교정 계획 대비 실적관리 상태 (계측기 검교정 성적서/태그 관리)\n※ 검교정 자격인증 인원 보유 협력사는 자체 검증 근거 확보 시 인정\n※ 검교정 실시 후 불확도 고려 합/부 판정 실시 (판정 기준 수립)\n→ 신뢰수준 95% 기준으로 측정된 불확도 대비 측정대상 관리 공차가 4배 이상 시 사용 가능\n예) 신뢰수준 95% 기준 불확도 0.002mm인 계측장비는 관리공차 ±0.008mm 이상의 부품만 측정 가능 (1:4 비율 반영)","dept":"품질팀","ev":"검교정 계획 대비 실적 / 검교정 성적서 / 계측기 검교정 관리대장"},{"id":"c035","src":"c","sq":"2-5","detail":"주요 검사구 유효성 확보여부 점검결과 (검사구 사용 시 마모, 유격 발생에 따른 측정 유효성 확인 필요)\n예) 사출품 측정용 검사구 3차원 데이터 측정결과, 치수 보증된 제품을 통한 자체 비교검증 데이터 등","dept":"품질팀","ev":"검사구 관리대장 / 검사구 이력카드 / 검사구 검증 성적서"},{"id":"c036","src":"c","sq":"2-5","detail":"교정 주기에 준한 정기적인 점검활동 외 운영 중인 계측장비에 대한 검정(Verification) 절차 수립 (예시 : 중량계 분동 점검 등)","dept":"품질팀","ev":"저울 점검(분동) 표준서 / 저울 검증 체크시트"},{"id":"c037","src":"c","sq":"2-6","detail":"계측기 운영 기준별 R&R 평가 계획 수립\n(자체제작 전용 계측기는 필히 실시할 것. 단, 자동 측정 검사 장비 제외 : 비커스경도기, 거칠기 측정기 등)","dept":"품질팀","ev":"게이지 R&R 평가 계획"},{"id":"c038","src":"c","sq":"2-6","detail":"계측 장비별 실제 사용인력(작업자/검사원) 계량형 R&R 검증 진행 데이터","dept":"품질팀","ev":"게이지 R&R 평가표"},{"id":"c039","src":"c","sq":"2-7","detail":"자주검사 실시주기/수량 유효성 확보여부 및 준수상태 ⇒ 초/종품 검증 프로세스 수립, 금형 캐비티별 검사 등\n▷ 공정 자주검사 항목 및 합부판정기준(한도견본 포함) 마련여부 및 자주검사 결과 기록관리 상태 (초·종품 검사 필수, 중품검사 선택)\n- 자주검사는 초·중·종품검사를 기본으로 하되, 중품검사는 생산 LOT, 작업시간, 생산수량을 고려하여 점검주기 설정","dept":"품질팀","ev":"검사기준서 / 초중종품 체크시트 / 외관검사 기준서"},{"id":"c040","src":"c","sq":"2-7","detail":"자주검사 점검항목 유효성(외관, 중량, 치수, 제품 내 제조 LOT 캘린더 각인 등) 확보여부 기록물 관리상태\n→ 외관검사 항목 : 게이트 사상불량, 파팅면 버 발생, 미성형, 웰드라인 등","dept":"품질팀","ev":"검사기준서 / 초중종품 체크시트 / 외관검사 기준서"},{"id":"c041","src":"c","sq":"2-7","detail":"자주검사 점검결과 신뢰도 확보여부 현장확인 (작업일보 대비 자주검사 일치성 점검, 측정 기록물과 실측값 비교 등)\n▷ 자주검사 주기 준수, 결과 신뢰성 상태 및 양품/불량품 혼입 방지 위한 관리기준 설정, 준수상태","dept":"제조(조립)","ev":"초중종물 체크시트"},{"id":"c042","src":"c","sq":"2-7","detail":"3차원 측정기, 형상 측정기 등 전산 연동된 계측장비 활용 시 점검이력 원본 데이터 저장관리","dept":"품질팀","ev":"데이터 저장 관리"},{"id":"c043","src":"c","sq":"2-8","detail":"검사기준 표준화 (검사협정서/검사기준서 내 검사항목/방법/시료수 명확화) 및 실제 검사방법 일치성 확인","dept":"품질팀","ev":"검사협정서 / 검사기준서 / 데이터 저장 관리"},{"id":"c044","src":"c","sq":"2-8","detail":"검사항목 적합성 (외관, 치수, 신뢰성 등 도면 요구항목 일치성)","dept":"품질팀","ev":"검사협정서 / 검사기준서 / 데이터 저장 관리"},{"id":"c045","src":"c","sq":"2-8","detail":"검사주기 및 시료수 일치성 점검 (캐비티별 부품검사 포함)","dept":"품질팀","ev":"자주검사·초중종품 관리 기준서 / 검사기준서 / 데이터 저장 관리"},{"id":"c046","src":"c","sq":"2-8","detail":"완제품 검사시점 확인 (LOT 생산 종료 시 최종검사 후 안전재고 확보토록 기준설정 등)\n※ 현장(완성품검사장/출하대기장)의 모든 완성품은 생산 즉시 검사 실시되어야 하며, 선입선출 관리되어야 한다","dept":"품질팀","ev":"데이터 저장 관리"},{"id":"c047","src":"c","sq":"2-8","detail":"최종품 검사 완료품 식별상태 확인 (생산 LOT 및 최종검사 완료 식별)","dept":"품질팀","ev":"데이터 저장 관리"},{"id":"c048","src":"c","sq":"2-8","detail":"유로 홀 반영부 등 기능부는 육안검사 외 고노게이지 등 치공구 활용한 품질보증 필요","dept":"품질팀","ev":"데이터 저장 관리"},{"id":"c049","src":"c","sq":"3-1","detail":"설비별 설비 일상 점검부위 및 점검방법 도식화 관리상태","dept":"생산관리","ev":"설비일상점검기준서 / 설비 일상 점검 체크시트"},{"id":"c050","src":"c","sq":"3-1","detail":"설비 내 부착 게이지류 상/하한 식별 및 측정 실측값 일상점검표 기록 관리","dept":"생산관리","ev":"설비일상점검 체크시트"},{"id":"c051","src":"c","sq":"3-1","detail":"설비 내 F/P 설비 경고등/알람 정상작동 및 설비 내 셋팅값/관리공차 표준과 일치여부","dept":"생산관리","ev":"F/P 점검 체크시트"},{"id":"c052","src":"c","sq":"3-1","detail":"설비 셋팅값 임의조작 방지를 위한 시건장치/KEY-LOCK 반영상태","dept":"생산관리","ev":"시건장치"},{"id":"c053","src":"c","sq":"3-1","detail":"주요 핵심설비 시업 시 설비 정상작동 여부 검증 프로세스 수립 (OK/NG 마스터 점검 또는 계측값 셋팅용 게이지 점검)","dept":"생산관리","ev":"E/P 점검 체크시트"},{"id":"c054","src":"c","sq":"3-1","detail":"캘리브레이션이 필요한 생산 및 검사장비는 시업 전 0점 조정(티칭) 후 이상유무(OK/NG 마스터를 활용)를 검증 필요","dept":"생산관리","ev":"E/P 점검 체크시트"},{"id":"c055","src":"c","sq":"3-2","detail":"주요 핵심설비 정기점검 계획수립 및 점검상태 (예: 설비 등급별 점검 주기 설정)\n1) 외주업체 정도점검 성적서 포함, 자체점검주기 반영\n※ 외주업체 또는 자체 정도점검 가능 설비/인력이 확보된 경우 인정","dept":"생산관리","ev":"설비 등급 평가서 / 설비 정기 점검 계획 / 설비 정기 점검 체크시트 / 설비 정도검사 성적서"},{"id":"c056","src":"c","sq":"3-2","detail":"설비 내 소모성 부자재류 점검/교체주기 설정 및 준수여부\n[필요 시 소모성 부자재 교체주기 설정근거 제시 필요, T/O 이력 등]","dept":"생산관리","ev":"교체주기 설정 근거 자료 (치공구 및 JIG 교체주기 설정 근거)"},{"id":"c057","src":"c","sq":"3-2","detail":"설비 부착 센서 및 게이지류에 대한 정도 보증 방안 수립 및 이행 상태\n1) 설비 내 주요 압력계 정기점검 정도보증 또는 검교정된 마스터 게이지 비교 검증활동 실시","dept":"품질팀","ev":"비교 검교정 성적서 / 게이지 검증 계획 대비 실적 / 비교 검증 계측기 관리대장 / 마스터 게이지"},{"id":"c058","src":"c","sq":"3-2","detail":"2) 금형 내 노출온도 센서 등 중요 센서류 고장여부 정기점검 시 정도보증 활동 필요\n(단, 부품생산 금형 미보유 업종 제외 - 예: 전기조립, 스프레이도장, 사출금형, 프레스금형 프레스 등)","dept":"생산관리","ev":"비교 검교정 성적서","status":"해당없음","note":"교재 기준 전기조립 업종 제외 항목"},{"id":"c059","src":"c","sq":"3-2","detail":"3) 전동툴 및 너트런너 점검주기 설정 및 정기적 토크 검사 진행","dept":"생산관리","ev":"검사기준서 / 검사 성적서"},{"id":"c060","src":"c","sq":"3-2","detail":"※ 설비 일상점검 항목을 제외한 세부 점검 필요부만 정기점검 계획 수립 및 점검 필요 (설비 업체의 정기점검 항목 반영 권장)","dept":"생산관리","ev":"설비정기점검 기준서"},{"id":"c061","src":"c","sq":"4-1","detail":"[CASE1 LOT 수작업관리 - 파렛트 or 부품단위] 보안/안전 부품 별도 식별 표시 : LOT 타각, 식별마크 등","dept":"생산관리","ev":"LOT NO 타각"},{"id":"c062","src":"c","sq":"4-1","detail":"[CASE1] 선입/선출 관리기준 유무 (공정~출하) - 관리 대장, 레이아웃","dept":"구매자재","ev":"선입선출 기준서 / 창고 LAY-OUT / 전산관리"},{"id":"c063","src":"c","sq":"4-1","detail":"[CASE1] 선입 선출 준수 여부 - 중요 부품 샘플링 점검, 인라인 투입 제품, 투입 대기 제품, 자재창고 적재 제품 생산일 점검","dept":"구매자재","ev":"선입선출 준수상태"},{"id":"c064","src":"c","sq":"4-1","detail":"[CASE1] 부품 LOT 표기 여부 (표준류 지정 시) - 각인, 스티커, 타각 등","dept":"생산관리","ev":"LOT 표기 관리 (부품식별표)"},{"id":"c065","src":"c","sq":"4-1","detail":"[CASE1] 부품 LOT 기록 마스터리스트 관리되고 역추적 가능 여부","dept":"생산관리","ev":"LOT 관리대장"},{"id":"c066","src":"c","sq":"4-1","detail":"[CASE2 LOT 전산관리 - 파렛트단위] 파렛트 납품단위 이종 LOT 생산품 혼입 방지 프로세스 수립 - 파렛트 납입 제품 혼입여부 실물 확인","dept":"구매자재","ev":"MES"},{"id":"c067","src":"c","sq":"4-1","detail":"[CASE2] 파렛트 바코드 라벨 부착 관리 여부 (바코드 라벨 유실 방지 대책 포함)\n- 생산 LOT 정보 포함, 보안/안전 부품 별도 식별 표시","dept":"구매자재","ev":"선입선출 기준서 / 창고 LAY-OUT / 전산관리"},{"id":"c068","src":"c","sq":"4-1","detail":"[CASE2] 파렛트 단위 공정 투입 시 바코드 리딩 - 미리딩 오류 발생 알람 및 선입선출 인터락 유무","dept":"생산관리","ev":"선입선출 준수상태"},{"id":"c069","src":"c","sq":"4-1","detail":"[CASE2] 파렛트 단위 LOT 전산 관리되고, 역추적 가능 여부","dept":"생산관리","ev":"LOT 표기 관리"},{"id":"c070","src":"c","sq":"4-1","detail":"[CASE3 LOT 전산관리 - 부품단위] 부품 바코드 라벨 부착 관리 여부 (바코드 라벨 유실 방지 대책 포함)\n- 생산 LOT 정보 포함, 보안/안전 부품 별도 식별 표시\n- 라벨 부착 위치는 정해져 있으며, 불완전 부착에 의한 상대물 간섭 없을 것","dept":"생산관리"},{"id":"c071","src":"c","sq":"4-1","detail":"[CASE3] 부품단위 공정 투입 시 바코드 리딩 - 미리딩 오류 발생 알람 및 선입선출 인터락 유무","dept":"생산관리"},{"id":"c072","src":"c","sq":"4-1","detail":"[CASE3] 부품 단위 LOT 전산 관리되고, 역추적 가능 여부","dept":"생산관리"},{"id":"c073","src":"c","sq":"4-2","detail":"자재 창고 Lay Out 현황도 작성 및 선입선출 다이 등 반영 상태 (구조적 시스템, 입/불출 절차 효율성 확보 여부)","dept":"구매자재","ev":"창고 LAY-OUT / 구조적 선입선출 / 현황판"},{"id":"c074","src":"c","sq":"4-2","detail":"입고품 적재/관리기준 수립 및 준수 (입고 완료품 찍힘/발청, 이물질 오염, 기타 손상 확인 시 감점)","dept":"구매자재","ev":"포장사양서 / 자재 보관 상태"},{"id":"c075","src":"c","sq":"4-2","detail":"원소재 보관 관리기준 수립 및 준수상태 (포장상태 및 개봉 후 식별방법 등)","dept":"구매자재","ev":"포장사양서 / 자재 보관 상태 (잔량 보관·사용 관리 표준서)"},{"id":"c076","src":"c","sq":"4-2","detail":"미사용 장기보관 자재류 처리기준 수립 및 이행상태\n설변에 의한 불용자재 발생 시 자재 식별 및 혼입 방지 관리 상태","dept":"구매자재","ev":"장기 재고 관리 기준서 / 장기재고 관리대장"},{"id":"c077","src":"c","sq":"4-2","detail":"항온/항습보관 필요 자재의 경우 보관장 관리기준 수립 및 준수 상태","dept":"구매자재","ev":"온습도 관리 기준 / 온습도 체크시트 / 정전기 관리 기준 / 전하량 체크시트"},{"id":"c078","src":"c","sq":"4-2","detail":"원소재 및 외주품 안전재고 관리기준 수립 및 외주품 결품 시 유사사양 대체 투입 금지","dept":"구매자재","ev":"안전재고 설정 기준"},{"id":"c079","src":"c","sq":"4-3","detail":"검사 전·후 식별 및 선입선출 관리\n소재사양 및 GRADE 식별절차","dept":"구매자재","ev":"검사 전후 식별 / 선입선출 관리"},{"id":"c080","src":"c","sq":"4-3","detail":"장기/불용/개발품 자재 관리기준 및 식별절차","dept":"구매자재","ev":"장기재고관리 업무 절차"},{"id":"c081","src":"c","sq":"4-3","detail":"공정 투입 후 잔량관리 (보관상태/식별표시/유효기간 설정 등)","dept":"제조(조립)","ev":"잔량관리 기준서"},{"id":"c082","src":"c","sq":"4-3","detail":"여러 사양의 부품을 동시 생산하는 라인의 SUB품 조립 작업 시 사양관리 방안 마련\n※ B-code 인터락 또는 부품 보관박스 LABEL 구분 후 작업일보 SUB품 사양(품번 기입) 활동으로 정사양 여부 시업 전 점검","dept":"제조(조립)","ev":"부품 식별표 / 공정이동표"},{"id":"c083","src":"c","sq":"4-4","detail":"품목별/공정별 장입(적재) 기준 수립 및 준수상태 / 과다적재 예방을 위한 장입 한계 기준설정 등","dept":"생산관리","ev":"포장사양서"},{"id":"c084","src":"c","sq":"4-4","detail":"외관확인이 어려운 공정처리 전/후 재공품 보관용기 식별절차 수립 및 준수상태\n(예: 표면처리, 열처리 전/후 용기 식별관리 절차 수립 등)","dept":"제조(조립)","ev":"작업대기·완료 식별"},{"id":"c085","src":"c","sq":"4-4","detail":"제품 특성을 고려한 용기 관리기준 설정 (청정도 관리 대상품 이물질 유입 예방목적 용기 세척, 오염방지 커버 적용 등)","dept":"조달팀","ev":"용기관리기준 설정 / 용기 청소 표준서"},{"id":"c086","src":"c","sq":"4-4","detail":"포장 용기 다단적재 및 현장 적재상태 (종이BOX, 프라스틱BOX, 전용용기 등 적재 관리기준 수립 및 이행상태)","dept":"조달팀","ev":"적정 한계선"},{"id":"c087","src":"c","sq":"4-4","detail":"완제품 보관관리 기준 및 관리상태\n: 성적서 기록상태, 완제품 보관관리(별도공간/식별공간, 청결관리, 간지사용 등 제품 외관 및 기능에 품질문제 발생 가능여부)","dept":"조달팀","ev":"포장사양서"},{"id":"c088","src":"c","sq":"4-4","detail":"이동 또는 보관 대차/팔레트에 의한 부품손상(부품 간 간섭 찍힘, 적입인출 시 대차간섭 등) 방지 사전 검토 필요","dept":"제조(조립)","ev":"포장사양서"},{"id":"c089","src":"c","sq":"5-1","detail":"작업자 안전관리 프로세스 수립 및 준수실태(현장확인)\n: 생산 중 핸드폰 미사용을 위한 별도 보관대 설치 및 시건장치, 라인투입 전 휴대폰 미반납 후 사용 시 조치방안\n: 안전 보호장구(보안경/헬멧/장갑 등) 착용 기준수립 및 이행상태 점검(일상)","dept":"생산관리","ev":"안전관리 업무 프로세스 / 핸드폰 보관대 / 안전 보호구 착용 기준 / 비상 대피도"},{"id":"c090","src":"c","sq":"5-1","detail":"업종별 안전사고 발생 예방을 위한 설비/레이아웃 반영 등 관리기준\n⇒ 예) 프레스 : 작업자 감지센서(안전BAR), 양수 조작버튼, 플라이휠 커버 등\n도금/도장 : 마스크 착용, 위험물(약품) 별도 보관장 마련 및 취급기준 수립\n용접 : 안전장갑 및 보호 안경 착용, 용접 스패터 비산 방지용 보호막 설치 등\n로봇, 자동 기계 설비(LOTO) : 전원차단(Lock-Out)과 경고표지 부착(Tag-Out) 실시","dept":"생산관리","ev":"양수 버튼 / 광 센서 / 안전보호구 착용 기준 / 보호막 설치 / 경고 표지 부착"},{"id":"c091","src":"c","sq":"5-1","detail":"작업 현장 내 안전표지/수칙 게시 및 작업자 교육\n작업 현장 내 위험요소(위험물)에 대한 사고예방 장비/시설물 설치 및 식별 표준류 반영\n1) 표준류 게시된 현위치 기준 소화 방재시설 위치 및 비상대피 동선 표기된 표준류 작성/게시\n2) 설비 간섭 등 고려 소화 방재시설 식별표, 비상대비 표시등 2층 높이 반영","dept":"생산관리","ev":"안전 표지/수칙 / 비상 대피도"},{"id":"c092","src":"c","sq":"5-1","detail":"운영 중인 설비에 대한 정기 안전관리 프로세스 수립 및 이행상태","dept":"생산관리","ev":"위험성 평가 절차 / 위험성 평가서 / 설비 일상·정기 점검체크시트"},{"id":"c093","src":"c","sq":"5-1","detail":"설비 점검 시(계획/비계획) 업무 처리절차 수립 : 2인 1개조 운영, 비정상 가동 예방절차 등","dept":"생산관리","ev":"설비 정기 점검 업무 기준서"},{"id":"c094","src":"c","sq":"5-2","detail":"설계변경/4M 변경 업무 프로세스 수립여부\n[세부 유형별 업무 처리절차 및 관리분담, 고객사 ISIR 재승인 필요 여부 등]","dept":"품질팀","ev":"4M 업무 프로세스 / 세부 유형별 업무 처리 절차"},{"id":"c095","src":"c","sq":"5-2","detail":"변경점 추적성 확보를 위한 마스터리스트 작성관리 [누락 발생 시 감점 처리]","dept":"품질팀","ev":"4M 변경 관리대장"},{"id":"c096","src":"c","sq":"5-2","detail":"변경점 누락 발생 예방을 위한 정기적인 점검활동 실시여부 [담당자 지정 및 점검 주기 설정관리]","dept":"품질팀","ev":"4M 누락방지 점검 체크시트"},{"id":"c097","src":"c","sq":"5-2","detail":"4M 변경품 이상여부 확인을 위한 초기유동관리 여부","dept":"품질팀","ev":"초기 유동관리 업무 기준서 / 초기 유동관리 체크시트(4M 변경 관리대장)"},{"id":"c098","src":"c","sq":"5-2","detail":"4M 변경이력 고객사 승인여부 확인 [고객사 승인본 접수관리]","dept":"품질팀","ev":"고객사 승인본"},{"id":"c099","src":"c","sq":"5-2","detail":"[4M변경] - 고객사 신고\n작업자 변경(실명제 및 주요/보완공정)/ 금형·지그 신작/ 생산설비 조건변경/ 재질변경/ 사급형태 변경/ 공급업체 변경/ 생산위치 변경/ 작업조건 변경/ 소재가공관련 관리기준 변경/ 공정관리 및 검사기준 변경/ 도면 관리기준 변경","dept":"품질팀","ev":"신고 유형별 세부 운영 기준"},{"id":"c100","src":"c","sq":"5-2","detail":"[일상 변동점] - 협력사 담당 중역 주관하에 변동점 관리 (고객사 미신고)\n작업자 임시 대체/ 작업자 근무 교대시간 변경/ 작업자 역할 분담 변경/ 수명이 짧은 금형·지그 신작/ 동일 조건의 설비 변경/ 설비 부분 개조/ 금형 및 설비 오류 발생 시/ 툴(공구) 변경/ 그리스·윤활유 정기보충(교체)/ 냉각수·워터호스 정기보충(교체)/ 설비 부자재 정기교체/ 사출부품 중량 변경/ 2,3차사 입고품 변경/ 리워크품, 지정조건 외 변경품 투입 시/ 도장·토출조건 변경/ 작업 속도·주기 변경/ 설비 온도·압력 변경/ 작업 각도·방식 변경/ 물류·납품 환경 변경/ 이력 PC 교체/ EOL 장비 PC 교체/ 단전·단수 발생/ 파업 발생/ 기타","dept":"생산관리","ev":"변동점 관리대장"},{"id":"c101","src":"c","sq":"5-3","detail":"도면에 명시된 외관, 치수, 기능, 주기를 검사협정 및 사내 검사기준 반영\n- 검사협정서/기준서/초도품 보증서 고객 승인본 보유\n- 도면 일치성 점검 담당자 지정하여 정기적 도면 대비 검사협정/기준서 일치성 점검 및 점검이력 관리\n※ 금형 노후화에 따른 성형부 마모로 중요치수 불만족 문제점 사전 검토 (치수 정기검사 항목 外 금형 마모 예상부 검사항목 추가)","dept":"품질팀","ev":"도면일치성점검 기준서 / 도면 일치성 점검 결과 보고서"},{"id":"c102","src":"c","sq":"5-3","detail":"검사협정 및 검사기준서 내 부품 검사항목(정기신뢰성 시험 포함)의 점검주기 준수여부","dept":"품질팀","ev":"도면일치성점검 기준서 / 도면 일치성 점검 결과 보고서"},{"id":"c103","src":"c","sq":"5-4","detail":"품질 매뉴얼/절차서/지침서 구비 및 적용상태\n구체적인 업무분장 수립상태","dept":"품질팀","ev":"품질 매뉴얼·절차서·지침서 / 업무분장표"},{"id":"c104","src":"c","sq":"5-4","detail":"SQ 인증업종 자체 내부심사[평가서 기준] 활동 실시 및 발췌 문제점에 대한 개선 활동 추진\n⇒ 점검결과 경영자/임원 보고 및 후속조치 활동 이력[증빙물 관리]","dept":"품질팀","ev":"SQ 자체 평가 계획 / SQ 자체 평가서"},{"id":"c105","src":"c","sq":"5-5","detail":"공정별 작업자/검사자 배치기준 수립 및 자격인증 평가 실시여부 [품질 표준류 내 검사지정 항목별 담당자]\n⇒ 자격인증 실시 기준 [부적합 판별 실기평가, 품질특성 교육, 동일업무 경력, 생산품 품질산포 발생 가능성 검증 등]\n※ 부적합 판별 실기평가 → 외관검사 : 부적합 유형별 검출능력 실기평가 / 치수검사 : 담당별 지정 계측기 사용능력 평가 [계측기 활용능력 평가로 CpK 산출 불필요]","dept":"품질팀","ev":"자격인증 평가 기준서 / 자격인증 평가서"},{"id":"c106","src":"c","sq":"5-5","detail":"자격인증 검증평가 결과에 대한 신뢰도 확보 필요 (수기 작성 원본데이터, 검증용 시료 확보 등)","dept":"품질팀","ev":"자격인증 수기 기록작성 / 계수형·게이지 R&R용 시료샘플"},{"id":"c107","src":"c","sq":"5-5","detail":"자격인증자 결원/휴가 시 대응인원 확보상태 및 후속조치 관리방안/실행상태","dept":"품질팀","ev":"자격인증 정/부 / 다기능표"},{"id":"c108","src":"c","sq":"5-5","detail":"작업자 결원으로 대체인원 투입 불가피 시, 투입 전 교육/품질보증 방안 등 관리 규정 수립 및 관리 상태점검","dept":"품질팀","ev":"다기능 평가표 / 다기능표"},{"id":"c109","src":"c","sq":"5-5","detail":"생산작업자 자격인증 : 동일작업 반복 생산 후 부품 간 산포발생 가능성 검증","dept":"품질팀","ev":"자격인증 실기 평가"},{"id":"c110","src":"c","sq":"5-5","detail":"중요/특별 공정에 대한 품질검사원 확보 및 자격인증 실시 필요\n⇒ 열처리/단조 : 조직 판독능력, 전자/조립 : 리워크 검사원, 도금/도장 : 액분석 검사원, 전자(납땜) : AOI 검사 담당자 등\n⇒ 전업종 : REWORK 공정 작업자\n※ 중요/특별특성 공정 자격인증평가 미실시, 허위작성 확인 시 이행도 '0'점 처리","dept":"품질팀","ev":"자격인증 기준서 / 자격인증 평가표 / 실시 평가서"},{"id":"c111","src":"c","sq":"5-6","detail":"부적합품 후공정 유출 방지를 위한 식별 및 격리방안 세부 작성 및 준수여부\n부적합(추정)품 처리 프로세스 수립 및 준수여부","dept":"품질팀","ev":"부적합품 처리 절차"},{"id":"c112","src":"c","sq":"5-6","detail":"공정 내 부적합품 보관용 보관박스 별도 비치 (RED BOX)","dept":"제조(조립)","ev":"부적합품 박스"},{"id":"c113","src":"c","sq":"5-6","detail":"생산 중 부적합품 발생수량과 실제 수거량 비교를 통한 부적합품 후공정 유출 발생 여부 점검활동 실시 [점검이력 보관]","dept":"제조(조립)","ev":"일일 불량 결산 장소 지정 / 일일불량 결산 일지"},{"id":"c114","src":"c","sq":"5-6","detail":"개발 등 시제품 생산 시 양산부품과 혼입 방지를 위한 식별 및 격리 절차 수립/준수상태 점검","dept":"품질팀","ev":"개발샘플 보관관리 기준서"},{"id":"c115","src":"c","sq":"5-6","detail":"낙하품은 처리기준 수립 및 처리이력 관리 필요 (낙하품 수량 및 처리결과 기록)\n예) 낙하품은 별도 격리/식별조치를 통한 혼입방지 및 폐기 또는 재사용(REWORK) 결정","dept":"품질팀","ev":"낙하품 처리 관리 기준"},{"id":"c116","src":"c","sq":"5-6","detail":"※ 완성품 외관/기능 검사 시 부적합 추정품 선별된 부품은 별도의 식별 표기 후 동일 검사장비 또는 품질 전문검사원을 통한 재검사 진행하되, 2차 검사 NG로 판별 시 폐기처리하고 재검사 및 폐기 이력관리 (생산LOT, 재검사 사유, 재검사 결과, 폐기 수량 등)\n예) 자동 검사장비를 통한 외관(Vision)/기능 검사 1차 NG → 동일장비 2차 재검사 → 재검사 NG 시 폐기\n생산라인 검사원 외관/기능 검사 1차 NG → 품질담당 전문 검사원 2차 재검사 → 재검사 NG 시 폐기\n단, Rework 가능 항목으로 고객사와 협의된 부적합 항목은 Rework 진행이 가능하나, Rework 진행 후 필히 라인 내 검사장비 또는 품질담당 전문 검사원의 재검사 진행 필요","dept":"품질팀","ev":"가성 불량 처리 절차"},{"id":"c117","src":"c","sq":"5-7","detail":"전년도 품질 실적대비 목표설정 및 실적 점검(1회/월) 상태\n⇒ 공정불량 (생산수량, 불량수, PPM), 고객불량 (납품수량, 불량수, PPM), 외주불량 (입고수량, 불량수, PPM)","dept":"품질팀","ev":"수입검사 불량율 / 공정검사 불량율 / 고객불량율"},{"id":"c118","src":"c","sq":"5-7","detail":"목표 미달 시 워스트 항목에 대한 근본적인 원인분석 및 개선대책 수립/유효성 평가 실시상태","dept":"품질팀","ev":"WORST 아이템 선정 / 개선대책 / 유효성 평가"},{"id":"c119","src":"c","sq":"5-7","detail":"고객 불량(필드 클레임) 문제점에 대한 고품분석 및 시정조치 활동 실시여부","dept":"품질팀","ev":"고객불만 관리대장 / 유효성평가 시트 / 개선대책서"},{"id":"c120","src":"c","sq":"5-8","detail":"정기적인 작업장/검사장 조도 관리를 위한 운영 프로세스 수립 [측정장소/시간, 조도 관리기준, 측정장소 지정]\n- 표준류 내 자주/순회검사 실시구간 조도관리 포인트 누락여부\n※ 야간작업 등 고려 일몰 후 조도측정 실시, 측정산포 최소화 목적 검사위치 지정 및 손 미거치 조건 조도측정 실시 등 (작업장 외부 환경 영향 없을 시 주간측정 가능)","dept":"품질팀","ev":"조도측정 기준서 / 조도측정 체크시트 / 조도 설정 기준서"},{"id":"c121","src":"c","sq":"5-8","detail":"▷ 정전기 방지 관련 업무표준 수립 (책임과 권한, 업무분장, 세부 관리기준 수립, 정기점검 실시 등)\n▷ 정전기 방지 대책수립 : 전자소자, LED 등 정전기 민감한 부품 작업 시 적용\n→ 작업자 제전대책(제전복, 제전장갑, 제전화, 제전띠 착용 등)\n→ 작업대 제전대책(접지, 제전매트 등) / 창고 및 이동 대차 접지, 제전박스 사용\n→ 작업환경 : 출입문 제전대책, 바닥 제전여부 / 정전기 측정 장비 보유","dept":"품질팀","ev":"정전기 관리 기준 / 필터 청소·교체 대장 / 전하량 측정 관리대장 / 출입자 정전기 체크","status":"해당없음","note":"당사 정전기(ESD) 관리 체계 없음"},{"id":"c122","src":"c","sq":"5-8","detail":"이물 방지 대책\n- 제전화 이물 제거 후 현장 투입, AIR부스 Filter 청소 및 교환 주기 수립\n- 크린매트 교체 주기 수립\n- AIR부스 출입 정원 기준 수립 : 과다 출입 시 이물 제거 효과 저하","dept":"생산관리"},{"id":"c123","src":"c","sq":"5-9","detail":"정기적인 3정5행 현장개선 프로세스 수립 (점검 체크시트 작성, 점검 주기, 업무 분담, 지적사항 개선 시정조치 완료여부)\n현장점검 시 3정 5행 관리실태","dept":"생산관리","ev":"3정5행 업무 FLOW / 3정5행 지침서 / 3정5행 체크시트 / 3정5행 개선 대책서"},{"id":"c124","src":"c","sq":"5-10","detail":"REWORK 작업을 위한 별도 공간 운영 시 작업을 위한 TOOL 및 자재의 비치 상태","dept":"제조(조립)","ev":"리워크실"},{"id":"c125","src":"c","sq":"5-10","detail":"리워크 작업 시 이물 유입 방지 대책 적용 상태 (점착롤러로 장갑 오염 제거, 알코올 사용 극세사천으로 이물제거 등)","dept":"제조(조립)","ev":"장갑 교체 주기 기준"},{"id":"c126","src":"c","sq":"5-10","detail":"리워크 가능부품 선정기준 수립 및 관리상태 / 수정불가 폐기대상 소자류 선정 LIST","dept":"품질팀","ev":"리워크부품 선정 기준서"},{"id":"c127","src":"c","sq":"5-10","detail":"리워크 가능수준(교체, 리터치) 세부적/구체적 관리기준 설정 및 관리상태\n└ 리워크 과정에서 비정상/이종 부자재 사용 방지 방안","dept":"품질팀","ev":"리워크부품 선정 기준서"},{"id":"c128","src":"c","sq":"5-10","detail":"리워크 금지부품은 폐기 처분 및 이력관리","dept":"품질팀","ev":"부적합품 폐기 관리대장"},{"id":"c129","src":"c","sq":"5-10","detail":"리워크 부품 재검사 누락 방지대책 (리워크품 검사 누락 시 공정 투입방지 인터락 적용)\n- 리워크품 사양확인 LOT 추적성 및 선입선출 관리상태\n- 투입되는 부품의 품번, 로트(제조일자), 투입시간에 대한 이력관리 여부\n- 불량부품 리워크 시 품질검사항목 설정 및 리워크 전후 검사 이력 유지 관리상태","dept":"품질팀","ev":"리워크 관리대장"},{"id":"c130","src":"c","sq":"5-10","detail":"REWORK 전/후 부품의 식별 관리기준 및 준수상태\nREWORK 제품의 출하 절차 준수 상태","dept":"품질팀","ev":"작업표준서 (리워크 식별 태그 부착 및 기록관리)"},{"id":"c131","src":"c","sq":"5-11","detail":"제품 생산 시 공정 누락 방지를 위한 작업환경 구축 상태 (공정이동 전표 활용 등)","dept":"생산관리","ev":"공정 이동전표 / MES SYSTEM"},{"id":"c132","src":"c","sq":"5-11","detail":"제품 생산 시 자재 소진에 의한 부품 및 부자재 등 누락 방지 방안 운영 상태\n→ 정기적인 부자재 입고/소진량과 완제품 생산실적 비교검증 활동 실시 등","dept":"생산관리","ev":"F/PROOF"},{"id":"c133","src":"c","sq":"5-12","detail":"「정성품질」 활동 관련 업무분장(키맨)\n- 「정성품질」 수평전개 교육 담당/ 품질문제 발생 시 개선활동 담당/ 고객사 협업 담당 등","dept":"품질팀","ev":"정성품질 업무 기준서"},{"id":"c134","src":"c","sq":"5-12","detail":"정성품질 가이드 사내 임직원 전파교육 실시 이력 관리","dept":"품질팀","ev":"정성품질 교육일지"},{"id":"c135","src":"c","sq":"5-12","detail":"정성품질 통신문 품질현황판 게시 및 사내 임직원 전파교육 실시 이력 관리","dept":"품질팀","ev":"정성품질 통신문"},{"id":"c136","src":"c","sq":"5-12","detail":"제조현장 「정성품질」 관련 예방/개선 프로세스 수립 (제조현장 반영내역 확인)\n- 예방활동 : 휴먼에러 발생 예방을 위한 작업자/공정/설비 등 예방점검 개선 이력\n- 개선활동 : 중요 품질문제(작업자 휴먼에러) 발생 시 해당 공정 시정조치 활동 이력\n→ 발생 원인에 대한 세부적인 원인 분류 및 근본적인 시정조치 활동 실시","dept":"품질팀","ev":"정성품질 업무 기준서"},{"id":"c137","src":"c","sq":"5-12","detail":"「정성품질」 유지 및 관리실태 점검 활동 실시이력 (현황 및 개선대책 경영진 보고)\n- 제조현장 표준류 준수, 작업공수 일치성, 공정검사 기준 준수 등 「정성품질」 관리실태 정기적 점검이력\nex) 제조현장 확인 시 수작업 조립 어려움, 작업 공수 불명확, 역조립/오조립 가능성, 신규/임시 작업자 표준 준수 등 「정성품질」 개선 필요항목 확인","dept":"품질팀","ev":"정성품질 점검 체크시트"},{"id":"c138","src":"c","sq":"5-12","detail":"「정성품질」 정착화 및 붐업 조성을 위한 포상제도 운영관리\n- 「정성품질」 관련 사전 예방활동 및 개선 우수사례에 대한 포상제도 운영기준 수립 및 실적","dept":"품질팀","ev":"포상제도 운영기준 / 포상 실적"},{"id":"k001","src":"k","group":"자체점검 지적","sq":"1_2","title":"설비 가동중단 후 재가동 절차","detail":"EOL 설비 이상 발생 시 가동중단 기록 의무화","desc":"【보는 것】 EOL 이상(에러·정지) 발생 시 일시·원인·조치·재가동 확인자가 기록되어 있는지\n【준비】 가동중단 일지 양식에 EOL 이상 항목 추가, Line Set-up C/Sheet와 연계\n【예시】 11/12 이후 EOL 이상 발생 건 전부 기록 → 미발생일도 \"발생 없음\" 표기","ev":"가동중단 일지, Line Set-up C/Sheet","imp":"★★","dept":"제조(조립)","co":"품질팀","owner":"김성래","status":"미완료"},{"id":"k002","src":"k","group":"자체점검 지적","sq":"1_2","title":"설비 가동중단 후 재가동 절차","detail":"비계획 중단 시 중단 전/후 MES 신규 LOT 분리","desc":"【보는 것】 설비 정지 전 생산품과 재가동 후 초품 검증품이 MES에서 다른 LOT로 구분되는지\n【준비】 비계획 중단 → 재가동 시 신규 LOT 생성 규정 작업표준서/절차서 반영, MES 운영 교육\n【예시】 11/12 MES 이력은 정지 전/후 동일 LOT → 개선 후 사례 1건 확보","ev":"MES LOT 이력 화면, 가동중단 절차서 개정본","imp":"★★","dept":"생산관리","co":"제조(조립)","owner":"유연승","status":"미완료"},{"id":"k003","src":"k","group":"자체점검 지적","sq":"1_5","title":"공정 중요 작업조건 관리","detail":"중점관리항목 월별 추이도 작성 및 이상 경향 조치기준 수립","desc":"【보는 것】 토크렌치 검사(19±1kgf)·인장(490N)·그리스 도포량 측정값이 월별 그래프로 관리되고, 이상 경향(규격 근접·연속 상승 등) 시 조치 기준이 있는지\n【준비】 26.08~11월 실측 데이터로 추이도 작성, 조치기준(예: 규격 80% 초과 시 설비 점검) 문서화","ev":"중점관리항목 추이도, 조치기준서","imp":"★★","dept":"제조(조립)","co":"품질팀","owner":"김성래","status":"미완료"},{"id":"k004","src":"k","group":"자체점검 지적","sq":"1_6","title":"조립설비·공정조건 관리","detail":"커넥터 당김검사 마킹 위치·색상 작업표준서 명시 + 한도견본","desc":"【보는 것】 당김검사 후 마킹 위치·색상이 작업표준서에 그림으로 있고 현장 실물과 일치하는지\n【준비】 작업표준서 개정(마킹 기준), 마킹 OK/NG 사진 한도견본 비치","ev":"작업표준서 개정본, 한도견본 사진","imp":"★★","dept":"생산관리","co":"제조(조립)","owner":"유연승","status":"미완료"},{"id":"k005","src":"k","group":"자체점검 지적","sq":"1_7","title":"그리스 도포공정 관리","detail":"그리스 니들/카트리지 교체주기 기준 수립","desc":"【보는 것】 니들·카트리지 교체주기(수량/일수)와 교체 이력이 있는지\n【준비】 소모품 교체주기 기준서(2_8과 통합) 제정, 교체 이력 대장 운영\n※ 개봉일·유효기간 라벨(25.09.01→28.09.01)은 조치 완료","ev":"소모품 교체주기 기준서, 교체 이력 대장","imp":"★★","dept":"제조(조립)","co":"품질팀","owner":"김성래","status":"미완료","note":"2_8·3_2 소모품 항목과 통합 관리"},{"id":"k006","src":"k","group":"자체점검 지적","sq":"1_7","title":"그리스 도포공정 관리","detail":"그리스 도포 과다/과소 한도견본 현장 비치","desc":"【보는 것】 도포 적정/과다/과소 사진 한도견본이 도포 공정에 비치되어 있는지\n【준비】 실물 사진 촬영 → 한도견본 제작·승인 → 현장 게시","ev":"한도견본(사진), 한도견본 리스트 등록","imp":"★★","dept":"제조(조립)","co":"품질팀","owner":"김성래","status":"미완료"},{"id":"k007","src":"k","group":"브로제 회신 후속","sq":"2_3","title":"검사용 마스터 관리","detail":"EOL OK/NG 마스터 관리기준서 제정","desc":"【보는 것】 마스터 식별(품번·표시), 판정 공차, 수명/갱신 주기, 이탈 시 조치가 문서로 있는지\n【준비】 기준서 제정 (1호기·2호기 공통), OK/NG 마스터 실물 식별 라벨 부착\n【브로제 회신】 11/26 조치계획 \"제정 예정\" 으로 회신 → 일정 확정 필요","ev":"EOL 마스터 관리기준서, 마스터 식별 사진","imp":"★★★","dept":"품질팀","co":"제조(조립)","owner":"김유래","status":"미완료","note":"브로제 3.1/2.3 조치계획"},{"id":"k008","src":"k","group":"브로제 회신 후속","sq":"2_3","title":"검사용 마스터 관리","detail":"1호기(KIL) EOL 마스터 MES 자동 저장 + 시업 인터락 적용","desc":"【보는 것】 1호기도 2호기처럼 MES 제품유형 MASTER로 시업 검증값이 자동 저장되고, 미실시 시 생산 진행이 막히는지\n【준비】 MES/설비 프로그램 수정, 적용 후 1주 이상 기록 확보\n【브로제 회신】 \"적용 예정\" 으로 회신, 적용일 공란 → 일정 확정","ev":"MES MASTER 기록 화면(1호기), 인터락 동작 사진","imp":"★★★","dept":"생산관리","co":"제조(조립)","owner":"유연승","status":"미완료","note":"브로제 3.1 조치계획 / 적용 전까지 수기 일지 유지"},{"id":"k009","src":"k","group":"브로제 회신 후속","sq":"2_5","title":"계측기 신뢰성 확보","detail":"EOL 측정부(전류·전압·변위·소음) 정도점검 기준 수립 및 실시","desc":"【보는 것】 EOL이 직접 측정하는 Stroke·속도·소음·전류·전압에 대해 교정 계측기와 비교한 정도점검 기록이 있는지\n【준비】 정도점검 기준(주기·방법·허용차) 수립 → 1회 실시 → 성적서 보관, 정기점검 계획에 반영\n【브로제 회신】 \"계획 수립 예정(일정 미정)\" 으로 회신 → 일정 확정 필요","ev":"정도점검 기준서, 정도점검 성적서","imp":"★★★","dept":"품질팀","co":"제조(조립)","owner":"김웅길","status":"미완료","note":"브로제 3.1 조치계획 / 3_2 연계"},{"id":"k010","src":"k","group":"브로제 회신 후속","sq":"2_6","title":"게이지 R&R","detail":"CMM 위치도 Ø1.0 R&R 실시 및 결과 브로제 송부","desc":"【보는 것】 26년 R&R 계획표에 CMM 항목이 추가되어 있고 실시 결과(%R&R ≤10%)가 있는지\n【준비】 김웅길·안동기 10pcs×3회 측정 → R&R Sheet 작성 → 브로제 송부\n【브로제 회신】 실시 예정일 공란으로 회신","ev":"26년 R&R 계획표(CMM 추가), CMM R&R Sheet","imp":"★★★","dept":"품질팀","co":"-","owner":"김웅길","status":"미완료","note":"브로제 2.6 회신"},{"id":"k011","src":"k","group":"자체점검 지적","sq":"2_8","title":"공정별 설비 검증활동","detail":"소모품 교체주기 기준서 제정 (니들·토크 비트·EOL 커넥터 핀) 및 이력 대장","desc":"【보는 것】 소모품별 교체주기(수량/기간)·예비부품 기준·교체 이력이 한 곳에서 관리되는지\n【준비】 소모품 리스트 → 교체주기·안전재고 설정 → 이력 대장 운영 (1_7·3_2·3_3과 통합)","ev":"소모품 교체주기 기준서, 교체 이력 대장","imp":"★★","dept":"품질팀","co":"제조(조립)","owner":"김유래","status":"미완료","note":"1_7·2_9·3_2·3_3 통합"},{"id":"k012","src":"k","group":"자체점검 지적","sq":"2_9","title":"완성품 검사기준·한도견본","detail":"EOL 커넥터 핀(리노핀) 교체일지 운영","desc":"【보는 것】 홀더 품번·교체 품번·교체 일자·교체자 기록이 있고 교체주기가 설정되어 있는지\n【준비】 교체일지 양식 제정, 최근 교체 이력 소급 기록","ev":"EOL 핀 교체일지","imp":"★★","dept":"품질팀","co":"제조(조립)","owner":"김유래","status":"미완료","note":"3_3 일괄 교체주기와 연계"},{"id":"k013","src":"k","group":"자체점검 지적","sq":"3_1","title":"설비 일상점검","detail":"일상점검표 미생산일 '미가동' 표기 규정 및 관리자 확인","desc":"【보는 것】 일상점검표에 공란 일자가 없고, 미생산일은 \"미가동\"으로 표기되며 관리자 주간 서명이 있는지\n【준비】 일상점검 절차에 규정 추가, 11월 이후 점검표 전수 확인","ev":"일상점검표(12월분), 절차 개정본","imp":"★★","dept":"생산관리","co":"제조(조립)","owner":"유연승","status":"미완료"},{"id":"k014","src":"k","group":"자체점검 지적","sq":"3_2","title":"설비 정기점검","detail":"핵심설비(EOL·토크미터·인장시험기·그리스 도포기) 등급별 정기점검 기준·연간 계획 수립","desc":"【보는 것】 설비 등급(A/B/C) 기준과 등급별 점검주기·항목이 있고 27년 연간 계획이 수립되어 있는지\n【준비】 설비 등급 평가 → 정기점검 기준서 → 27년 계획표 (EOL 정도점검 항목 포함)","ev":"설비 정기점검 기준서, 27년 정기점검 계획","imp":"★★★","dept":"생산관리","co":"제조(조립)","owner":"유연승","status":"미완료","note":"11/12 다수미흡 항목"},{"id":"k015","src":"k","group":"자체점검 지적","sq":"3_2","title":"설비 정기점검","detail":"소모품·예비부품 리스트 및 안전재고 기준 수립, 예비부품 확보","desc":"【보는 것】 EOL 센서·커넥터 핀·토크 비트·니들 등 예비부품 리스트와 보유 수량이 있는지\n【준비】 예비부품 리스트(품번·수량·보관위치) 작성, 미보유품 구매","ev":"예비부품 리스트, 재고 사진","imp":"★★★","dept":"생산관리","co":"제조(조립)","owner":"유연승","status":"미완료","note":"11/12 다수미흡 항목"},{"id":"k016","src":"k","group":"자체점검 지적","sq":"3_3","title":"지그·TOOL 관리","detail":"KIL ASSY 지그 점검주기·수명 기준 및 연간 보전계획 수립","desc":"【보는 것】 커버링 조립 지그·스핀들 삽입 지그·EOL 지그·인장 지그 관리대장에 점검주기·수명·보전계획이 있는지\n【준비】 지그 관리대장 보완(점검주기·수명 shot/기간), 27년 보전계획","ev":"지그 관리대장, 지그 보전계획","imp":"★★","dept":"생산관리","co":"제조(조립)","owner":"유연승","status":"미완료"},{"id":"k017","src":"k","group":"자체점검 지적","sq":"3_3","title":"지그·TOOL 관리","detail":"EOL 지그 핀 일괄 교체주기 설정","desc":"【보는 것】 EOL 지그 핀 교체주기(삽입 횟수/기간)가 설정되어 교체일지와 연결되는지\n【준비】 핀 제조사 수명 사양 확인 → 교체주기 설정 → 2_9 교체일지에 반영","ev":"교체주기 기준, EOL 핀 교체일지","imp":"★★","dept":"생산관리","co":"제조(조립)","owner":"유연승","status":"미완료","note":"2_9 연계"},{"id":"k018","src":"k","group":"자체점검 지적","sq":"4_4","title":"용기 표준화 관리","detail":"이동용 대차 이동 시 KIL ASSY 간섭·찍힘 재현성 TEST","desc":"【보는 것】 대차 이동(경사·단차·급정지) 후 제품 간섭·찍힘이 없음을 확인한 TEST 기록이 있는지\n【준비】 TEST 조건·결과(사진) 기록, 필요 시 칸막이·완충재 보완","ev":"대차 이동 재현성 TEST 보고서","imp":"★★","dept":"제조(조립)","co":"조달팀","owner":"김성래","status":"미완료"},{"id":"k019","src":"k","group":"자체점검 지적","sq":"5_3","title":"검사협정·도면 관리","detail":"KIL ASSY 검사협정서·검사기준서·PPAP 승인본 파일링","desc":"【보는 것】 브로제 PPAP 승인 상태(전산) 캡처 또는 승인 메일 출력본이 검사협정서와 함께 보관되어 있는지\n【준비】 PPAP 포털 승인 화면 캡처·메일 출력 → 파일링","ev":"PPAP 승인 캡처/메일, 검사협정서","imp":"★★","dept":"품질팀","co":"-","owner":"김유래","status":"미완료"},{"id":"k020","src":"k","group":"자체점검 지적","sq":"5_6","title":"부적합품 관리","detail":"낙하품 일일 기록 의무화 ('발생 없음' 포함)","desc":"【보는 것】 낙하품 발생 수량·처리결과(폐기/재검사)가 매일 기록되는지\n【준비】 낙하품 기록 양식(일일점검표 통합 가능) 운영, 12월부터 기록","ev":"낙하품 기록표(12월분)","imp":"★★","dept":"품질팀","co":"제조(조립)","owner":"김유래","status":"미완료"},{"id":"k021","src":"k","group":"자체점검 지적","sq":"5_10","title":"REWORK 관리","detail":"리워크 관리지침에 EOL 재검사 이력·리워크품 격리 박스·QR 식별 기준 추가","desc":"【보는 것】 EOL 1차 NG → 재검사 LOT·사유·결과 이력표가 있고, 리워크품이 별도 박스·QR로 식별되는지\n【준비】 리워크 관리지침 개정, 리워크 박스 식별 사진","ev":"리워크 관리지침 개정본, 재검사 이력표","imp":"★★","dept":"품질팀","co":"제조(조립)","owner":"김유래","status":"미완료"},{"id":"k022","src":"k","group":"자체점검 지적","sq":"5_12","title":"정성품질","detail":"26년 하반기 정성품질 포상 실시 및 기록","desc":"【보는 것】 포상 운영기준에 따른 26년 포상 실적(대상자·일자·내용)이 있는지\n【준비】 하반기 우수사례 선정 → 포상 → 기록","ev":"포상 실적 기록","imp":"★","dept":"품질팀","co":"PM","owner":"김유래","status":"미완료"},{"id":"k023","src":"k","group":"브로제 회신 후속","sq":"1_8","title":"조립공정 이물방지","detail":"이물방지 기준값(장갑 교체주기·에어 압력·청소 주기) 작업표준서 개정 및 현장 게시","desc":"【보는 것】 브로제 회신한 기준(장갑 1회/일+수시, 에어 0.3~0.5MPa 100%, 청소 시업 전·종업 후)이 작업표준서/일상점검표에 반영되어 현장 게시되었는지\n【준비】 작업표준서 개정(Rev. up) → 게시 → 시업 C/Sheet 장갑 교체 확인란 추가","ev":"작업표준서 개정본, 현장 게시 사진, 시업 C/Sheet","imp":"★★★","dept":"생산관리","co":"제조(조립)","owner":"유연승","status":"진행중","note":"브로제 1.8 회신 (11/26 사진 송부 완료)"},{"id":"k024","src":"k","group":"브로제 회신 후속","sq":"2_1","title":"수입검사 기준","detail":"사급품 수입검사 기준서 8종(HD-KIL-02-01~08) 결재·비치 및 HD-SSP-20 Rev.1 배포","desc":"【보는 것】 기준서 승인 서명(김승원 팀장)이 완료되고 수입검사장에 비치, 지침서 Rev.1이 배포되었는지\n【준비】 결재 → 문서 등록(관리번호) → 수입검사장 비치, 지침서 Rev.1 배포 기록","ev":"기준서 결재본, 문서 등록대장, 배포 기록","imp":"★★★","dept":"품질팀","co":"-","owner":"김유래","status":"진행중","note":"브로제 2.1 회신 (11/26 송부 완료)"},{"id":"k025","src":"k","group":"브로제 회신 후속","sq":"2_2","title":"수입검사 누락방지","detail":"2026 입고검사 List 검사자 기입 및 11~12월 입고분 갱신","desc":"【보는 것】 입고검사 List 24건 검사자란이 채워지고 11월 이후 입고분이 추가되었는지\n【준비】 검사자 기입, 입고 시마다 N=5 검사·기록","ev":"2026 입고검사 List 최신본","imp":"★★","dept":"품질팀","co":"구매자재","owner":"김유래","status":"진행중","note":"브로제 2.2 회신 (11/26 송부 완료)"},{"id":"k026","src":"k","group":"지속관리","sq":"2_1","title":"수입검사 기준","detail":"사급품 입고 Lot별 외관검사 N=5 실시·기록 유지","desc":"【보는 것】 입고 건마다 N=5 검사, 성적서 접수 체크, 합격 표시가 List에 기록되는지\n【준비】 입고 시마다 기록, 월말 품번별 집계 확인","ev":"2026 입고검사 List","imp":"★","dept":"품질팀","co":"구매자재","owner":"김유래","status":"완료","note":"[지속관리]"},{"id":"k027","src":"k","group":"지속관리","sq":"2_3","title":"검사용 마스터 관리","detail":"1호기 OK/NG 마스터 시업 검증 수기 일지 매일 기록 (MES 적용 전까지)","desc":"【보는 것】 시업 시 OK/NG 마스터 측정값(작동거리·속도·소음·이음·Delivery·Hole count)이 매 생산일 기록되는지\n【준비】 생산일 누락 없이 기록, 2호기는 MES MASTER 기록 확인","ev":"1호기 마스터 수기 일지, 2호기 MES MASTER 기록","imp":"★","dept":"제조(조립)","co":"품질팀","owner":"김성래","status":"완료","note":"[지속관리] 브로제 2.3 회신 근거 자료"},{"id":"k028","src":"k","group":"지속관리","sq":"4_2","title":"수입자재 보관","detail":"그리스 개봉일·유효기간 라벨 유지 (신규 개봉 시 개봉일 표기)","desc":"【보는 것】 사용 중 용기에 개봉 25.09.01 / 유효 28.09.01 라벨이 있고, 신규 개봉분도 표기되는지\n【준비】 개봉 시 라벨 표기 규정 준수, 유효기간 경과분 투입 금지","ev":"그리스 용기 라벨 사진","imp":"★","dept":"제조(조립)","co":"구매자재","owner":"김성래","status":"완료","note":"[지속관리] HD-KIL-02-08 기준"},{"id":"k029","src":"k","group":"지속관리","sq":"1_8","title":"조립공정 이물방지","detail":"장갑 교체·에어블로잉·작업대 청소 일일 실시 및 점검표 기록","desc":"【보는 것】 시업 C/Sheet 장갑 교체란, 일상점검표 청소란이 매일 체크되는지","ev":"시업 C/Sheet, 일상점검표","imp":"★","dept":"제조(조립)","co":"-","owner":"김성래","status":"완료","note":"[지속관리]"},{"id":"k030","src":"k","group":"지속관리","sq":"5_5","title":"자격인증","detail":"작업자 자격인증 갱신 (유효기간 27.01.12 / 김현지 27.01.29)","desc":"【보는 것】 유효기간 만료 전 재평가·인증서 재발급, 다기능공표 최신화\n【준비】 27.01 초 숙련도 평가 일정 수립, 신규 투입자 사전교육 기록 유지","ev":"자격인증서, 다기능공표","imp":"★★","dept":"품질팀","co":"생산관리","owner":"김유래","status":"미완료","note":"브로제 1.4 회신 자료 기준"},{"id":"k031","src":"k","group":"지속관리","sq":"2_6","title":"게이지 R&R","detail":"27년 R&R 계획 수립 (CMM 위치도 연 1회 포함)","desc":"【보는 것】 27년 계획표에 V/C·외관·EOL 이음·CMM 항목과 측정자·실시월이 있는지","ev":"27년 R&R 계획표","imp":"★","dept":"품질팀","co":"-","owner":"김웅길","status":"미완료"},{"id":"k032","src":"k","group":"지속관리","sq":"1_2","title":"설비 가동중단 후 재가동 절차","detail":"Line Set-up C/Sheet 월 1회 작성현황 자체점검 지속","desc":"【보는 것】 11·12월 자체점검 기록이 있는지 (26.05~10 실적 확인됨)","ev":"Line Set-up 자체점검 기록","imp":"★","dept":"제조(조립)","co":"-","owner":"김성래","status":"완료","note":"[지속관리]"},{"id":"k033","src":"k","group":"지속관리","sq":"1_5","title":"공정 중요 작업조건 관리","detail":"Shift별 그리스 도포량 저울 측정·토크렌치 n=5/Lot·인장 n=3/Lot 기록 유지","desc":"【보는 것】 CP 기준대로 매 Shift/Lot 기록이 빠짐없이 있는지","ev":"공정검사 기록(MES/일보)","imp":"★","dept":"제조(조립)","co":"-","owner":"김성래","status":"완료","note":"[지속관리]"},{"id":"k034","src":"k","group":"지속관리","sq":"5_8","title":"조도관리","detail":"조도 측정 월 1회(일몰 후) 기록 유지 — KIL 조립/EOL/최종검사대","desc":"【보는 것】 11·12월 측정 기록 1,000Lux 이상","ev":"조도 통합 관리 Sheet","imp":"★","dept":"품질팀","co":"-","owner":"김유래","status":"완료","note":"[지속관리]"},{"id":"k035","src":"k","group":"평가 대비","sq":"-","title":"평가 대비","detail":"자체점검 Rev.1(701점) 승인 서명 및 지적사항 개선 증빙 파일링","desc":"【준비】 점검자·수행자·승인자 서명, 지적사항 23건 개선대책란 확정 → 개선 증빙(사진·문서) 항목별 파일링","ev":"자체점검표 Rev.1 서명본, 개선 증빙 파일","imp":"★★★","dept":"품질팀","co":"PM","owner":"김유래","status":"미완료"},{"id":"k036","src":"k","group":"평가 대비","sq":"-","title":"평가 대비","detail":"브로제 추가확인자료 회신 세트 보관 (PPT 9장 + 기준서 8종 + 입고검사 List + 지침서 Rev.1 + R&R 5건 + 자격인증)","desc":"【준비】 11/26 송부본 1세트 출력·파일링, 회신 조치계획 3건(MES 인터락·마스터 기준서·정도점검) 일정 확정 후 브로제 재통보","ev":"회신 자료 세트, 재통보 메일","imp":"★★★","dept":"품질팀","co":"-","owner":"김웅길","status":"진행중"},{"id":"k037","src":"k","group":"평가 대비","sq":"-","title":"평가 대비","detail":"현장 게시물 최신 Rev. 확인 라운딩 (작업표준서·CP 점검항목·한도견본·자격인증서·이물방지 기준)","desc":"【보는 것】 게시 리스트와 현장 게시물 Rev. 일치, 훼손·누락 없음","ev":"게시물 점검 리스트","imp":"★★","dept":"생산관리","co":"품질팀","owner":"유연승","status":"미완료"},{"id":"k038","src":"k","group":"평가 대비","sq":"-","title":"평가 대비","detail":"KIL ASSY 라인 3정5S·안전(휴대폰 보관·보호구) 점검 라운딩","desc":"【보는 것】 정위치·정품·정량 표시, RED BOX·격리구역 TAG, 보호구 착용 점검표 기록","ev":"라운딩 체크 사진","imp":"★","dept":"생산관리","co":"제조(조립)","owner":"유연승","status":"미완료"},{"id":"k039","src":"k","group":"평가 대비","sq":"-","title":"평가 대비","detail":"평가 당일 입회자·설명 담당 지정 및 자료 열람 순서(평가서 항목 순) 준비","desc":"【준비】 항목별 설명 담당(1장 제조, 2장 품질, 3장 설비, 4장 자재, 5장 품질) 지정, 증빙 파일 항목 순 정렬","ev":"입회자 명단, 증빙 인덱스","imp":"★★","dept":"PM","co":"품질팀","owner":"김승원","status":"미완료","note":"평가일 확정 후 조정"},{"id":"k040","src":"k","group":"지속관리","sq":"4_2","title":"수입자재 보관","detail":"자재창고 3정5S·선입선출·Lay-out 현황도 일치 유지, 유효기간 자재 장기재고 월 1회 점검","desc":"【보는 것】 Lay-out 현황도와 실제 위치 일치, 선입선출 구조, 사급품(모터·하네스) 원포장 유지, 적재 기준 준수, 유효기간 자재(그리스) 장기재고 점검 기록\n【준비】 월 1회 창고 점검표 운영, 유효기간 자재 리스트 갱신","ev":"창고 점검표, 유효기간 자재 리스트","imp":"★","dept":"구매자재","co":"품질팀","owner":"홍영필","status":"완료","note":"[지속관리] 11/12 양호 판정 유지"},{"id":"k041","src":"k","group":"지속관리","sq":"4_3","title":"입고품 식별","detail":"입고품 검사 전/후 구역 분리 및 합격 식별(바코드·합격도장) 유지","desc":"【보는 것】 검사 대기/합격/부적합 구역 TAG·Lay-out 분리, 합격품만 자재창고 이동, MES 입고등록 기록","ev":"현장 사진, MES 입고등록 이력","imp":"★","dept":"구매자재","co":"품질팀","owner":"홍영필","status":"완료","note":"[지속관리] 11/12 양호 판정 유지"},{"id":"k042","src":"k","group":"평가 대비","sq":"-","title":"평가 대비","detail":"자재창고·사급품 보관장 3정5S 라운딩 (적재 한계선·원포장·TAG·유효기간 라벨)","desc":"【보는 것】 정위치·정품·정량 표시, 적재 한계선, 사급품 원포장·덮개 보관, 그리스 개봉일 라벨, 통로 적치물 없음","ev":"라운딩 체크 사진","imp":"★★","dept":"구매자재","co":"조달팀","owner":"홍영필","status":"미완료"},{"id":"k043","src":"k","group":"지속관리","sq":"2_1","title":"수입검사 기준","detail":"사급품 입고 통보 및 Grease 성적서(COA) 접수·전달","desc":"【보는 것】 사급품 입고 시 품질팀 검사 요청(입고 통보)이 누락 없이 이루어지고, Grease 입고 시 브로제 COA가 접수·전달되는지\n【준비】 입고 통보 기록, Grease COA 파일링 (수입검사 기준서 HD-KIL-02-08)","ev":"입고 통보 기록, Grease COA","imp":"★","dept":"구매자재","co":"품질팀","owner":"김상혁","status":"완료","note":"[지속관리]"},{"id":"k044","src":"k","group":"지속관리","sq":"3_2","title":"설비 정기점검","detail":"설비 예비부품(EOL 센서·커넥터 핀·토크 비트·니들) 구매 및 안전재고 유지","desc":"【보는 것】 예비부품 리스트 기준 수량이 확보되어 있고 소진 시 재구매되는지\n【준비】 생산관리 예비부품 리스트 확정 후 구매, 재고 수량 기록","ev":"예비부품 재고 현황","imp":"★★","dept":"생산관리","co":"구매자재","owner":"유연승","status":"미완료","note":"3_2 예비부품 기준 수립 후 진행"},{"id":"k045","src":"k","group":"현장점검(12/02)","sq":"4_3","title":"입고품 식별","detail":"KIL ASSY 부자재 사진 포함 자재 식별표 부착","desc":"【현장점검 12/02】 부자재 창고 — 사급품(모터·하네스·하우징·커버·가이드·커버링·스핀들·스프링·스크류·그리스) 보관 위치별로 품명·품번·실물 사진이 들어간 식별표 부착\n【보는 것】 식별표와 실물 일치, 유사품(L/R, 유사 품번) 혼입 방지","ev":"식별표 부착 사진","imp":"★★","dept":"구매자재","co":"품질팀","owner":"홍영필","status":"미완료"},{"id":"k046","src":"k","group":"현장점검(12/02)","sq":"4_2","title":"수입자재 보관","detail":"부자재 창고 현황판 최신화 및 간판 제작 후 자재창고 식별","desc":"【현장점검 12/02】 창고 현황판(Lay-out·품목·담당자) 최신 Rev.로 갱신, 자재창고 입구·구역 간판 제작·설치\n【보는 것】 현황판 ↔ 실제 배치 일치, 구역명 간판으로 식별 가능","ev":"현황판·간판 사진","imp":"★★","dept":"구매자재","co":"생산관리","owner":"홍영필","status":"미완료"},{"id":"k047","src":"k","group":"현장점검(12/02)","sq":"4_1","title":"LOT 추적성","detail":"부자재 불출 시 라벨 발행 확인 (원재료 창고)","desc":"【현장점검 12/02】 원재료 창고에서 부자재 불출 시 불출 라벨(품번·수량·LOT·일자) 발행 여부 확인\n【보는 것】 불출 라벨 ↔ MES 불출 이력 일치, 라인 투입품에 라벨 부착","ev":"불출 라벨 샘플, MES 불출 이력","imp":"★★","dept":"구매자재","co":"제조(조립)","owner":"김상혁","status":"미완료"},{"id":"k048","src":"k","group":"현장점검(12/02)","sq":"3_3","title":"지그·TOOL 관리","detail":"EOL 검사실 JIG 보관함 정비","desc":"【현장점검 12/02】 EOL 검사실 내 L/R 지그·예비 지그 보관함 지정(정위치·식별 라벨·수량 표시), 바닥·작업대 방치 금지\n【보는 것】 지그 관리대장 ↔ 보관함 실물 일치","ev":"보관함 사진","imp":"★★","dept":"제조(조립)","co":"생산관리","owner":"김성래","status":"미완료"},{"id":"k049","src":"k","group":"현장점검(12/02)","sq":"2_3","title":"검사용 마스터 관리","detail":"EOL 체크시트(수기/MES) 기록 확인","desc":"【현장점검 12/02】 1호기 수기 마스터 일지·시업 C/Sheet, 2호기 MES MASTER 기록이 생산일 누락 없이 기록되는지 점검\n【보는 것】 미기록 일자 없음, 기록값 규격 내, 확인자 서명","ev":"EOL 체크시트, MES MASTER 기록","imp":"★★","dept":"제조(조립)","co":"품질팀","owner":"김성래","status":"미완료","note":"2_3 지속관리 항목과 연계"},{"id":"k050","src":"k","group":"현장점검(12/02)","sq":"4_1","title":"LOT 추적성","detail":"EOL 검사 완료품 Lay-out 위치 확인 (각 공정별 위치 지정)","desc":"【현장점검 12/02】 EOL 검사 완료품·검사 대기품·NG품의 보관 위치를 공정별로 지정하고 바닥 표시·간판 설치\n【보는 것】 검사 전/후 혼입 방지, Lay-out 도면과 일치","ev":"Lay-out 도면, 현장 사진","imp":"★★","dept":"생산관리","co":"조달팀","owner":"유연승","status":"미완료"},{"id":"k051","src":"k","group":"현장점검(12/02)","sq":"2_3","title":"검사용 마스터 관리","detail":"EOL 검사실 내부 마스터 샘플 비치 확인","desc":"【현장점검 12/02】 OK/NG 마스터 샘플이 EOL 검사실 내 지정 위치(식별 라벨·보관함)에 비치되어 있는지 확인\n【보는 것】 마스터 식별(OK/NG·품번·등록일), 유효기간, 보관 상태","ev":"마스터 보관함 사진, 마스터 리스트","imp":"★★★","dept":"품질팀","co":"제조(조립)","owner":"김유래","status":"미완료","note":"2_3 마스터 관리기준서와 연계"},{"id":"k052","src":"k","group":"현장점검(12/02)","sq":"1_6","title":"조립설비·공정조건 관리","detail":"구리스 도포 및 스크류 조립 공정 F/P·E/P 확인","desc":"【현장점검 12/02】 그리스 도포 공정(미도포 감지)·스크류 체결 공정(카운터 인터락 2회, 토크 F/Proof)의 Fool Proof / Error Proof 동작 확인 및 검증 기록\n【보는 것】 F/P 리스트 ↔ 설비 실제 동작, 일일 F/P 검증 기록(NG 샘플 투입)","ev":"F/P 리스트, F/P 검증 기록","imp":"★★★","dept":"생산관리","co":"품질팀","owner":"유연승","status":"미완료","note":"CP OP-50 F/Proof 항목"},{"id":"k053","src":"k","group":"현장점검(12/02)","sq":"1_7","title":"그리스 도포공정 관리","detail":"구리스 도포 공정 압력계 L/R 압력 공차 상이 확인 (설비 업체 문의)","desc":"【현장점검 12/02】 L/R 도포 압력계 지시값 차이 원인 확인 — 설비 업체 문의(압력계 정도·배관·레귤레이터), 허용 공차 설정\n【보는 것】 L/R 압력 설정값·허용차가 작업표준서/C/Sheet에 명시","ev":"설비 업체 회신, 압력 기준 설정 기록","imp":"★★★","dept":"생산관리","co":"품질팀","owner":"유연승","status":"미완료"},{"id":"k054","src":"k","group":"현장점검(12/02)","sq":"2_5","title":"계측기 신뢰성 확보","detail":"각 조립 공정 압력계 검교정 확인 실시","desc":"【현장점검 12/02】 그리스 도포·조립 설비 압력계 검교정 대상 등록 여부 확인, 미등록 시 계측기 리스트 등록 및 교정(또는 비교 점검) 실시\n【보는 것】 교정필증·이력카드, 차기 교정일","ev":"계측기 리스트, 교정 성적서","imp":"★★","dept":"품질팀","co":"생산관리","owner":"김웅길","status":"미완료"},{"id":"k055","src":"k","group":"현장점검(12/02)","sq":"1_6","title":"조립설비·공정조건 관리","detail":"구리스 도포 공정 경광봉 설치 확인","desc":"【현장점검 12/02】 도포 공정 이상(미도포·압력 이상·NG) 시 경광봉 점등 여부 확인, 미설치 시 설치\n【보는 것】 이상 발생 → 경광봉 작동 → 작업자 조치 연계","ev":"경광봉 설치 사진, 동작 확인 기록","imp":"★★","dept":"생산관리","co":"제조(조립)","owner":"유연승","status":"미완료"},{"id":"k056","src":"k","group":"현장점검(12/02)","sq":"1_5","title":"공정 중요 작업조건 관리","detail":"구리스 도포 공정 체크시트에 총 도포량 기입란 추가","desc":"【현장점검 12/02】 Shift별 저울 측정 C/Sheet에 1차(커버 0.1g+모터 0.4g)·2차(하우징 0.6g+스핀들 0.2g) 개별값과 총 도포량 기입란 추가 개정\n【보는 것】 CP OP-50 기준값과 C/Sheet 항목 일치","ev":"C/Sheet 개정본","imp":"★★","dept":"품질팀","co":"제조(조립)","owner":"김유래","status":"미완료","note":"1_5 추이도와 연계"},{"id":"k057","src":"k","group":"현장점검(12/02)","sq":"4_3","title":"입고품 식별","detail":"작업 시작 전 각 부자재 위치 일원화","desc":"【현장점검 12/02】 공정별 부자재 투입 위치(트레이·박스)를 작업표준서 Lay-out과 동일하게 고정, 시업 시 위치 확인 항목 추가\n【보는 것】 작업자별 위치 상이 없음, 시업 C/Sheet 확인란","ev":"시업 C/Sheet, 현장 사진","imp":"★★","dept":"제조(조립)","co":"생산관리","owner":"김성래","status":"미완료"},{"id":"k058","src":"k","group":"현장점검(12/02)","sq":"4_4","title":"용기 표준화 관리","detail":"공 BOX 보관 Lay-out 확보","desc":"【현장점검 12/02】 공 BOX(사급품 빈 박스·완성품 공박스) 보관 구역 지정 및 바닥 표시, 통로 적치 금지\n【보는 것】 Lay-out 도면 반영, 적재 한계선","ev":"Lay-out 도면, 현장 사진","imp":"★","dept":"생산관리","co":"제조(조립)","owner":"유연승","status":"미완료"},{"id":"k059","src":"k","group":"현장점검(12/02)","sq":"4_4","title":"용기 표준화 관리","detail":"출하 창고 박스 먼지·이물 유입 대책 확인","desc":"【현장점검 12/02】 출하 대기 박스 상부 개방 여부 확인, 덮개/비닐 커버 또는 밀폐 보관 대책 수립, 보관 기간 기준\n【보는 것】 박스 내부 이물 없음, 커버 적용 사진","ev":"대책 사진, 보관 기준","imp":"★★","dept":"조달팀","co":"구매자재","owner":"강세훈","status":"미완료"},{"id":"k060","src":"k","group":"현장점검(12/02)","sq":"4_1","title":"LOT 추적성","detail":"완제품 보관장소 간판 일원화","desc":"【현장점검 12/02】 완제품 보관 구역 간판(품명·고객사·구역명) 양식 통일 및 설치\n【보는 것】 간판 ↔ Lay-out 현황판 일치","ev":"간판 설치 사진","imp":"★","dept":"조달팀","co":"생산관리","owner":"강세훈","status":"미완료"},{"id":"k061","src":"k","group":"지속관리","sq":"4_1","title":"LOT 추적성","detail":"출하품 ID Tag↔현품 일치·MES 출하 등록 및 출하창고 Lay-out 관리 유지","desc":"【보는 것】 출하 시 ID Tag↔현품 대조(CP OP-90), 출하품 MES 등록, 출하창고 Lay-out·적재 기준 준수","ev":"출하 기록, 출하창고 Lay-out","imp":"★","dept":"조달팀","co":"생산관리","owner":"강세훈","status":"완료","note":"[지속관리] 11/12 양호 판정 유지"},{"id":"k062","src":"k","group":"평가 대비","sq":"-","title":"평가 대비","detail":"출하창고·완성품 보관장 3정5S 라운딩 (Lay-out·적재 한계선·용기 청결·대차 상태)","desc":"【보는 것】 정위치·정품·정량, 적재 한계선, 용기 청결, 대차 이동 시 제품 간섭 없음","ev":"라운딩 체크 사진","imp":"★★","dept":"조달팀","co":"구매자재","owner":"강세훈","status":"미완료"},{"id":"k063","src":"k","group":"평가 대비","sq":"-","title":"평가 대비","detail":"CFT 조직도(R00, 26.12.01) 결재 및 주간 품질회의체 체크리스트 리뷰 운영","desc":"【준비】 CFT 조직도 입안·검토·승인 결재, 매주 품질 주간회의체에서 부서별 진행상태 리뷰 및 미착수 항목 독려","ev":"CFT 조직도 결재본, 주간회의 기록","imp":"★★","dept":"PM","co":"전 부서","owner":"김승원","status":"진행중"}];
+const SQ_TITLES={"1-1":"표준류 작성 및 준수 상태","1-2":"설비 가동중단(계획/비계획) 후 재가동 시 업무처리 절차 수립 및 준수상태","1-3":"외국인 배치 운영공정 현지어 번역/게시된 표준류 반영상태","1-4":"품질관리 취약 시간대 관리기준 수립 및 관리상태 (주말특근 및 비지정 작업자 투입 시 포함)","2-1":"수입검사 실시기준 수립 및 준수상태","2-2":"수입검사 누락방지 절차 수립(수입검사 대장 LIST 작성) 및 준수 상태","2-3":"검사용 마스터(한도견본) 관리기준 수립 및 준수상태","2-4":"정기검사(신뢰성 시험 포함) 실시계획 수립 및 준수상태 (실시결과 신뢰성 확보 요구됨)","2-5":"계측기/검사구 보유 및 신뢰성 확보상태 (검교정 주기설정, 교정상태)","2-6":"게이지 R&R 실시기준 수립 및 준수 상태","2-7":"제품별 자주검사/순회검사 기준 설정 및 준수, 기록관리 상태","2-8":"완제품 검사기준 수립 및 준수상태 점검","3-1":"설비 일상점검 업무절차 수립 및 준수여부","3-2":"설비 정기점검 업무절차 수립 및 준수여부","4-1":"원자재 및 재공품, 출하품 LOT 추적성 관리 프로세스 수립 및 준수상태","4-2":"수입자재 보관장 관리기준 수립 및 준수상태","4-3":"입고품 식별관리 기준 수립 및 준수여부","4-4":"재공품/완성품 용기 표준화 관리기준 수립 및 이행상태","5-1":"안전사고 발생 예방을 위한 업무 프로세스 수립 및 준수실태","5-2":"설계변경, 4M 변경처리 업무절차 수립 및 준수여부","5-3":"품목별 도면기준 검사협정 체결 및 관리기준 준수상태 (도면 일치성)","5-4":"품질경영체제 구축을 위한 자체적 업무 표준 준수 및 시정조치 관리 상태","5-5":"자격인증 관리기준 수립 및 준수상태","5-6":"수입검사/생산공정/최종검사 부적합(추정)품에 대한 격리/식별절차 수립 및 준수여부","5-7":"품질실적 점검 프로세스 수립 및 개선활동 실시상태","5-8":"검사 유효성 확보를 위한 조도관리, 제품 신뢰도 확보를 위한 정전기, 이물 방지 대책 수립 및 준수실태","5-9":"3정 5행 관리 프로세스 수립 및 준수실태","5-10":"불량부품 REWORK 시 관리기준 수립 및 이행 상태","5-11":"공정 누락 방지를 위한 작업환경 설정 상태","5-12":"「정성품질」 운영 프로세스는 마련되어 있고, 점검 및 포상활동은 실시되는가?"};
+const SQ_DEPTS=['품질팀','제조(조립)','생산관리','구매자재','조달팀','PM'];
+const SQ_CATS=[['C1','1. 생산 조건 관리'],['C2','2. 검사/시험'],['C3','3. 설비관리'],['C4','4. 자재관리'],['C5','5. 품질경영체제']];
+const SQ_KGROUPS=['자체점검 지적','브로제 회신 후속','현장점검(12/02)','지속관리','평가 대비','추가 항목'];
+let sqOverrides={}, sqFilter={dept:'',cat:'',status:'',q:'',over:false,mine:false}, sqEditId=null, sqPendingRender=false, sqLoaded=false;
+const escA=s=>esc(s).replace(/"/g,'&quot;');
+function sqToday(){const n=new Date();return dateKey(n.getFullYear(),n.getMonth(),n.getDate());}
+function sqItems(){
+  const out=[];
+  SQ_SEED.forEach((s,i)=>{const o=sqOverrides[s.id];if(o&&o.deleted)return;out.push({...s,...(o||{}),_ord:i});});
+  Object.values(sqOverrides).forEach(o=>{if(o&&o.custom&&!o.deleted&&o.id)out.push({status:'미완료',...o,_ord:1e6+(o.createdAt||0)/1e6});});
+  out.forEach(it=>{
+    if(!it.status)it.status='미완료';
+    if(it.src==='k'){it.group=it.group||'추가 항목';it.catKey='K:'+it.group;}
+    else{it.catKey='C'+(String(it.sq||'').split('-')[0]||'9');it.title=SQ_TITLES[it.sq]||it.title||'';}
+  });
+  out.sort((a,b)=>{const ka=sqSortKey(a),kb=sqSortKey(b);for(let i=0;i<ka.length;i++){if(ka[i]!==kb[i])return ka[i]-kb[i];}return 0;});
+  return out;
+}
+function sqSortKey(it){
+  if(it.src==='k'){let g=SQ_KGROUPS.indexOf(it.group);if(g<0)g=SQ_KGROUPS.length;return [1,g,0,it._ord];}
+  const p=String(it.sq||'').split('-').map(n=>parseInt(n)||0);return [0,p[0]||9,p[1]||99,it._ord];
+}
+function sqIsOver(it,t){return !!it.due&&it.due<(t||sqToday())&&it.status!=='완료'&&it.status!=='해당없음';}
+function sqStat(list){
+  const s={total:list.length,done:0,wip:0,todo:0,na:0,over:0,nodue:0};const t=sqToday();
+  list.forEach(it=>{
+    if(it.status==='완료')s.done++;else if(it.status==='진행중')s.wip++;else if(it.status==='해당없음')s.na++;else s.todo++;
+    if(sqIsOver(it,t))s.over++;
+    if(!it.due&&it.status!=='완료'&&it.status!=='해당없음')s.nodue++;
+  });
+  s.target=s.total-s.na;s.rate=s.target?Math.round(s.done/s.target*100):0;return s;
+}
+function sqBarHtml(s){
+  const t=s.target||1;
+  return `<i class="b-done" style="width:${(s.done/t*100).toFixed(1)}%" title="완료 ${s.done}"></i><i class="b-wip" style="width:${(s.wip/t*100).toFixed(1)}%" title="진행중 ${s.wip}"></i>`;
+}
+function sqStatRow(name,s,active,onclick){
+  return `<div class="sq-srow ${active?'active':''}" onclick="${onclick}">
+    <div class="sq-sname" title="${escA(name)}">${esc(name)}</div>
+    <div class="sq-bar">${sqBarHtml(s)}</div>
+    <div class="sq-srate">${s.rate}%</div>
+    <div class="sq-snum"><span class="g">완료 ${s.done}</span> · <span class="o">진행중 ${s.wip}</span> · 미완료 ${s.todo}${s.na?` · 해당없음 ${s.na}`:''}${s.over?` · <span class="r">기한초과 ${s.over}</span>`:''} <span style="color:var(--text3)">/ 대상 ${s.target}</span></div>
+  </div>`;
+}
+function sqCatMatch(it,cat){if(!cat)return true;if(cat==='KALL')return it.src==='k';if(cat==='CALL')return it.src!=='k';return it.catKey===cat;}
+function sqFiltered(all){
+  const f=sqFilter,q=(f.q||'').toLowerCase().trim(),t=sqToday(),me=currentUser?String(currentUser.name||'').trim():'';
+  return all.filter(it=>{
+    if(f.dept){if(f.dept==='기타'){if(SQ_DEPTS.includes(it.dept))return false;}else if(it.dept!==f.dept)return false;}
+    if(!sqCatMatch(it,f.cat))return false;
+    if(f.status&&it.status!==f.status)return false;
+    if(f.over&&!sqIsOver(it,t))return false;
+    if(f.mine&&(!me||String(it.owner||'').trim()!==me))return false;
+    if(q){const blob=`${it.sq||''} ${it.title||''} ${it.detail||''} ${it.ev||''} ${it.desc||''} ${it.dept||''} ${it.co||''} ${it.owner||''} ${it.note||''} ${it.group||''}`.toLowerCase();if(!blob.includes(q))return false;}
+    return true;
+  });
+}
+function sqDdHtml(it,t){
+  if(!it.due||it.status==='해당없음')return '';
+  if(it.status==='완료')return `<span class="sq-dd ok">완료${it.doneDate?' '+it.doneDate.slice(5):''}</span>`;
+  const d=Math.round((new Date(it.due).getTime()-new Date(t).getTime())/86400000);
+  if(d<0)return `<span class="sq-dd over">⏰ ${-d}일 초과</span>`;
+  if(d<=7)return `<span class="sq-dd soon">D-${d}</span>`;
+  return `<span class="sq-dd ok">D-${d}</span>`;
+}
+function sqStClass(st){return st==='완료'?'s-done':st==='진행중'?'s-wip':st==='해당없음'?'s-na':'s-todo';}
+
+function renderSqCheck(){
+  const tab=document.getElementById('tab-sqcheck');if(!tab||!tab.classList.contains('active'))return;
+  const all=sqItems(),canW=canWrite('sqcheck'),today=sqToday(),f=sqFilter;
+  const S=sqStat(all);
+  document.getElementById('sqCount').textContent=`${all.length}건`;
+  document.getElementById('sqKpiTotal').textContent=S.target;
+  document.getElementById('sqKpiTotalSub').textContent=S.na?`전체 ${S.total}건 · 해당없음 ${S.na}건 제외`:`전체 ${S.total}건`;
+  document.getElementById('sqKpiDone').textContent=S.done;
+  document.getElementById('sqKpiRate').textContent=`완료율 ${S.rate}%`;
+  document.getElementById('sqKpiWip').textContent=S.wip;
+  document.getElementById('sqKpiTodo').textContent=S.todo;
+  document.getElementById('sqKpiTodoSub').textContent=`일정 미입력 ${S.nodue}건`;
+  document.getElementById('sqKpiOver').textContent=S.over;
+  sqSetHtml('sqOverallBar',sqBarHtml(S));
+  document.getElementById('sqOverallPct').textContent=S.rate+'%';
+
+  // 부서별 현황
+  const depts=SQ_DEPTS.slice();if(all.some(it=>!SQ_DEPTS.includes(it.dept)))depts.push('기타');
+  const byDept=d=>all.filter(it=>d==='기타'?!SQ_DEPTS.includes(it.dept):it.dept===d);
+  sqSetHtml('sqDeptStat',sqStatRow('전체',S,!f.dept,"sqSetDept('')")+depts.map(d=>sqStatRow(d,sqStat(byDept(d)),f.dept===d,`sqSetDept('${d}')`)).join(''));
+  // 분류별 현황
+  const kAll=all.filter(it=>it.src==='k');
+  sqSetHtml('sqCatStat',SQ_CATS.map(([k,n])=>sqStatRow(n,sqStat(all.filter(it=>it.catKey===k)),f.cat===k,`sqSetCat('${k}')`)).join('')
+    +(kAll.length?sqStatRow('KIL ASSY 조치항목',sqStat(kAll),f.cat==='KALL',"sqSetCat('KALL')"):''));
+  // 부서 칩
+  sqSetHtml('sqDeptChips',`<button class="sq-chip ${!f.dept?'active':''}" onclick="sqSetDept('')">전체 부서<small>${all.length}</small></button>`
+    +depts.map(d=>`<button class="sq-chip ${f.dept===d?'active':''}" onclick="sqSetDept('${d}')">${esc(d)}<small>${byDept(d).length}</small></button>`).join(''));
+  // 분류 셀렉트
+  const catSel=document.getElementById('sqFilterCat');
+  const kGroups=SQ_KGROUPS.filter(g=>kAll.some(it=>it.group===g));
+  sqSetHtml('sqFilterCat','<option value="">전체 분류</option><optgroup label="공통 요구사항 (교육 교재)"><option value="CALL">공통 요구사항 전체</option>'+SQ_CATS.map(([k,n])=>`<option value="${k}">${n}</option>`).join('')+'</optgroup>'
+    +'<optgroup label="KIL ASSY 조치항목"><option value="KALL">KIL ASSY 조치항목 전체</option>'+kGroups.map(g=>`<option value="K:${escA(g)}">${esc(g)}</option>`).join('')+'</optgroup>');
+  catSel.value=f.cat;if(catSel.value!==f.cat){f.cat='';catSel.value='';}
+  // 담당자 자동완성
+  const names=new Set();all.forEach(it=>{if(it.owner)names.add(String(it.owner).trim());});
+  Object.values(usersData||{}).forEach(u=>{if(u&&u.name&&(u.approved||isAdminCode(u.code)))names.add(String(u.name).trim());});
+  sqSetHtml('sqOwnerList',[...names].sort((a,b)=>a.localeCompare(b,'ko')).map(n=>`<option value="${escA(n)}"></option>`).join(''));
+  // 일괄 입력 바
+  const bulk=document.getElementById('sqBulk');
+  bulk.style.display=(f.dept&&canW)?'':'none';
+  document.getElementById('sqBulkLabel').textContent=f.dept?`[${f.dept}]`:'';
+
+  // 표 — 행 구성이 같으면 값만 제자리 갱신(입력·클릭 중 요소가 바뀌지 않게), 달라지면 다시 그림
+  const rows=sqFiltered(all);
+  document.getElementById('sqShown').textContent=`표시 ${rows.length}건 / 전체 ${all.length}건`;
+  const tb=document.getElementById('sqBody');
+  const grpAll={};all.forEach(it=>{const g=sqGrpKey(it);(grpAll[g]=grpAll[g]||[]).push(it);});
+  const sig=(canW?'W':'R')+'#'+rows.map(it=>[it.id,it.detail,it.ev,it.co,it.imp,it.title,it.group,SQ_DEPTS.includes(it.dept)?'':it.dept].join('~')).join('|');
+  if(tb._sig===sig){sqPendingRender=false;sqPatchRows(tb,rows,grpAll,today);return;}
+  if(tb._sig!==undefined&&sqFocusInTable()){sqPendingRender=true;sqPatchRows(tb,rows,grpAll,today);return;}
+  sqPendingRender=false;tb._sig=sig;
+  if(!rows.length){tb.innerHTML='<tr><td colspan="8"><div class="history-empty"><div class="history-empty-icon">✅</div>조건에 맞는 항목이 없습니다</div></td></tr>';return;}
+  const dis=canW?'':'disabled';
+  let html='',lastG=null;
+  rows.forEach(it=>{
+    const g=sqGrpKey(it);
+    if(g!==lastG){
+      lastG=g;
+      const head=it.src==='k'?`<span class="sq-gno">KIL</span>KIL ASSY 조치항목 — ${esc(it.group)}`:`<span class="sq-gno">${esc(it.sq)}</span>${esc(it.title)}`;
+      html+=`<tr class="sq-grp" data-g="${escA(g)}"><td colspan="8">${head}<span class="sq-gcnt">${sqGrpCnt(sqStat(grpAll[g]||[]))}</span></td></tr>`;
+    }
+    const deptOpts=(SQ_DEPTS.includes(it.dept)||!it.dept?SQ_DEPTS:[it.dept,...SQ_DEPTS]).map(d=>`<option ${d===it.dept?'selected':''}>${esc(d)}</option>`).join('');
+    const stOpts=['미완료','진행중','완료','해당없음'].map(s=>`<option ${s===it.status?'selected':''}>${s}</option>`).join('');
+    const sqLabel=it.src==='k'?(it.sq&&it.sq!=='-'?it.sq:'-'):it.sq;
+    html+=`<tr data-id="${it.id}" class="${sqRowClass(it,today)}">
+      <td class="sq-no">${esc(sqLabel)}</td>
+      <td class="sq-detail" onclick="openSqEdit('${it.id}')" title="클릭하면 상세 보기·수정">
+        <div class="sq-d">${it.imp?`<span class="sq-imp">${esc(it.imp)}</span>`:''}${esc(it.detail)}</div>
+        ${it.ev?`<div class="sq-ev">📎 ${esc(it.ev)}</div>`:''}
+      </td>
+      <td><select class="sq-in" data-f="dept" ${dis}>${it.dept?'':'<option value="" selected>선택</option>'}${deptOpts}</select>${it.co&&it.co!=='-'?`<div class="sq-co">협조 ${esc(it.co)}</div>`:''}</td>
+      <td><input class="sq-in" type="text" list="sqOwnerList" data-f="owner" value="${escA(it.owner||'')}" data-orig="${escA(it.owner||'')}" placeholder="담당자" ${dis}/></td>
+      <td><input class="sq-in" type="date" data-f="due" value="${escA(it.due||'')}" data-orig="${escA(it.due||'')}" ${dis}/><span class="sq-ddw">${sqDdHtml(it,today)}</span></td>
+      <td><select class="sq-in sq-st ${sqStClass(it.status)}" data-f="status" ${dis}>${stOpts}</select></td>
+      <td><span class="sq-note" title="${escA(it.note||'')}">${esc(it.note||'')}</span></td>
+      <td><button class="btn btn-ghost btn-sm" onclick="openSqEdit('${it.id}')" title="상세·수정">${canW?'✏️':'📄'}</button></td>
+    </tr>`;
+  });
+  tb.innerHTML=html;
+}
+function sqSetHtml(id,html){const el=document.getElementById(id);if(el&&el._h!==html){el.innerHTML=html;el._h=html;}}
+function sqFocusInTable(){const ae=document.activeElement;return !!(ae&&ae!==document.body&&ae.closest&&ae.closest('#sqBody'));}
+function sqGrpKey(it){return it.src==='k'?it.catKey:'S'+it.sq;}
+function sqGrpCnt(gs){return `완료 ${gs.done} / 대상 ${gs.target}${gs.over?` · <span style="color:var(--red)">기한초과 ${gs.over}</span>`:''}`;}
+function sqRowClass(it,today){return (sqIsOver(it,today)?'row-overdue ':'')+(it.status==='해당없음'?'sq-na ':'')+(it.status==='완료'?'sq-done':'');}
+function sqPatchRows(tb,rows,grpAll,today){
+  const map={};rows.forEach(it=>{map[it.id]=it;});
+  const ae=document.activeElement;
+  tb.querySelectorAll('tr[data-id]').forEach(tr=>{
+    const it=map[tr.dataset.id];if(!it)return;
+    const rc=sqRowClass(it,today);if(tr.className!==rc)tr.className=rc;
+    const setv=(fld,v)=>{const el=tr.querySelector(`[data-f="${fld}"]`);if(!el)return null;
+      if(el.tagName==='INPUT'&&el===ae)return el;           // 입력 중인 칸은 건드리지 않음
+      if(el.value!==v)el.value=v;if(el.tagName==='INPUT')el.dataset.orig=v;return el;};
+    setv('dept',it.dept||'');setv('owner',it.owner||'');setv('due',it.due||'');
+    const st=setv('status',it.status);if(st){const c='sq-in sq-st '+sqStClass(it.status);if(st.className!==c)st.className=c;}
+    const dd=tr.querySelector('.sq-ddw');if(dd){const h=sqDdHtml(it,today);if(dd._h!==h){dd.innerHTML=h;dd._h=h;}}
+    const nt=tr.querySelector('.sq-note');if(nt&&nt.textContent!==(it.note||'')){nt.textContent=it.note||'';nt.title=it.note||'';}
+  });
+  tb.querySelectorAll('tr.sq-grp').forEach(tr=>{const c=tr.querySelector('.sq-gcnt');if(c){const h=sqGrpCnt(sqStat(grpAll[tr.dataset.g]||[]));if(c._h!==h){c.innerHTML=h;c._h=h;}}});
+}
+window.sqSetDept=function(d){sqFilter.dept=(sqFilter.dept===d?'':d);renderSqCheck();};
+window.sqSetCat=function(c){sqFilter.cat=(sqFilter.cat===c?'':c);renderSqCheck();};
+
+async function sqSave(id,patch,quiet){
+  if(!canWrite('sqcheck')){showToast('수정 권한이 없습니다 (품질팀·개발팀·CFT)');return false;}
+  if(!db){showToast('DB 연결 후 이용해주세요');return false;}
+  if('status' in patch&&!('doneDate' in patch)){
+    const cur=sqItems().find(x=>x.id===id);
+    patch.doneDate=patch.status==='완료'?((cur&&cur.status==='완료'&&cur.doneDate)||sqToday()):'';
+  }
+  setSyncStatus('pend');
+  try{
+    await update(ref(db,'sqCheck/'+id),{...patch,id,updatedAt:Date.now(),updatedBy:currentUser?currentUser.name:''});
+    setSyncStatus('ok');if(!quiet)showToast('저장되었습니다 ✓');return true;
+  }catch(e){setSyncStatus('err');showToast('저장 실패: '+(e.message||e));return false;}
+}
+// 표 안에서 바로 수정 (셀렉트=즉시, 입력칸=포커스 이탈 시)
+(function(){
+  const tb=document.getElementById('sqBody');
+  tb.addEventListener('change',e=>{
+    const el=e.target;if(el.tagName!=='SELECT'||!el.dataset.f)return;
+    const tr=el.closest('tr');if(!tr)return;
+    sqSave(tr.dataset.id,{[el.dataset.f]:el.value},true);
+  });
+  tb.addEventListener('focusout',e=>{
+    const el=e.target,tr=el.closest?el.closest('tr'):null,id=tr?tr.dataset.id:null;
+    setTimeout(()=>{
+      if(id&&el.tagName==='INPUT'&&el.dataset.f){
+        const v=el.type==='text'?el.value.trim():el.value;
+        if(v!==(el.dataset.orig||'')){el.dataset.orig=v;sqSave(id,{[el.dataset.f]:v},true);}
+      }
+      if(sqPendingRender&&!sqFocusInTable())renderSqCheck();
+    },0);
+  });
+  tb.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT')e.target.blur();});
+  document.getElementById('sqFilterCat').addEventListener('change',e=>{sqFilter.cat=e.target.value;renderSqCheck();});
+  document.getElementById('sqFilterStatus').addEventListener('change',e=>{sqFilter.status=e.target.value;renderSqCheck();});
+  document.getElementById('sqSearch').addEventListener('input',e=>{sqFilter.q=e.target.value;renderSqCheck();});
+  document.getElementById('sqOnlyOver').addEventListener('change',e=>{sqFilter.over=e.target.checked;renderSqCheck();});
+  document.getElementById('sqOnlyMine').addEventListener('change',e=>{sqFilter.mine=e.target.checked;renderSqCheck();});
+  document.getElementById('sqResetFilter').addEventListener('click',()=>{
+    sqFilter={dept:'',cat:'',status:'',q:'',over:false,mine:false};
+    document.getElementById('sqFilterStatus').value='';document.getElementById('sqSearch').value='';
+    document.getElementById('sqOnlyOver').checked=false;document.getElementById('sqOnlyMine').checked=false;
+    renderSqCheck();
+  });
+})();
+
+// 부서 일괄 입력 (표시된 항목 중 비어 있는 담당자·목표일만 채움)
+document.getElementById('sqBulkApply').addEventListener('click',async()=>{
+  if(!canWrite('sqcheck')){showToast('수정 권한이 없습니다');return;}
+  const owner=document.getElementById('sqBulkOwner').value.trim(),due=document.getElementById('sqBulkDue').value;
+  if(!owner&&!due){showToast('담당자 또는 목표일을 입력해주세요');return;}
+  const rows=sqFiltered(sqItems()).filter(it=>it.status!=='완료'&&it.status!=='해당없음');
+  const patch={};let n=0;const now=Date.now(),by=currentUser?currentUser.name:'';
+  rows.forEach(it=>{
+    const p={};
+    if(owner&&!String(it.owner||'').trim())p.owner=owner;
+    if(due&&!it.due)p.due=due;
+    if(Object.keys(p).length){n++;Object.entries({...p,id:it.id,updatedAt:now,updatedBy:by}).forEach(([k,v])=>{patch['sqCheck/'+it.id+'/'+k]=v;});}
+  });
+  if(!n){showToast('비어 있는 칸이 없습니다 (이미 입력된 항목은 바꾸지 않습니다)');return;}
+  if(!await confirmModal(`[${sqFilter.dept}] 표시된 항목 중 ${n}건의 빈 칸에\n${owner?'담당자 : '+owner+'\n':''}${due?'목표일 : '+due+'\n':''}을(를) 입력합니다. 진행할까요?`,{confirmText:'일괄 적용',danger:false,title:'일괄 입력'}))return;
+  setSyncStatus('pend');
+  try{await update(ref(db),patch);setSyncStatus('ok');showToast(`${n}건 일괄 입력 완료 ✓`);document.getElementById('sqBulkOwner').value='';document.getElementById('sqBulkDue').value='';}
+  catch(e){setSyncStatus('err');showToast('저장 실패: '+(e.message||e));}
+});
+
+// 상세/수정 모달
+function sqFillModalSelects(){
+  document.getElementById('sqSqSel').innerHTML=Object.keys(SQ_TITLES).map(k=>`<option value="${k}">${k} ${esc(SQ_TITLES[k])}</option>`).join('');
+}
+function sqSyncSrcUI(){
+  const k=document.getElementById('sqSrc').value==='k';
+  document.getElementById('sqSqSel').style.display=k?'none':'';
+  document.getElementById('sqSqTxt').style.display=k?'':'none';
+}
+document.getElementById('sqSrc').addEventListener('change',sqSyncSrcUI);
+function sqOpenModal(it,isNew){
+  const canW=canWrite('sqcheck');
+  const canText=isNew||(it&&it.custom)||isAdminUser(currentUser)||userTeam(currentUser)==='quality';
+  sqFillModalSelects();
+  document.getElementById('sqModalTitle').textContent=isNew?'체크리스트 항목 추가':(canW?'체크리스트 항목 수정':'체크리스트 항목 상세');
+  const info=document.getElementById('sqInfo');
+  if(isNew){info.innerHTML='';}
+  else{
+    const head=it.src==='k'?`KIL ASSY 조치항목 · ${esc(it.group)}${it.sq&&it.sq!=='-'?` · 평가서 ${esc(it.sq)}`:''}${it.title&&it.title!=='평가 대비'?` · ${esc(it.title)}`:''}`:`${esc(it.sq)} ${esc(it.title)}`;
+    info.innerHTML=`<div class="sq-infobox"><div class="t">${head}${it.imp?` <span class="sq-imp">${esc(it.imp)}</span>`:''}</div>${it.desc?`<div class="d">${esc(String(it.desc).replace(/ \/ 【/g,'\n【'))}</div>`:''}</div>`;
+  }
+  document.getElementById('sqSrcRow').style.display=isNew?'grid':'none';
+  document.getElementById('sqSrc').value=(it&&it.src)||'c';sqSyncSrcUI();
+  document.getElementById('sqSqSel').value=(it&&it.src!=='k'&&it.sq)||'1-1';
+  document.getElementById('sqSqTxt').value=(it&&it.src==='k'&&it.sq)||'';
+  const dSel=document.getElementById('sqDept');
+  const dl=(it&&it.dept&&!SQ_DEPTS.includes(it.dept))?[it.dept,...SQ_DEPTS]:SQ_DEPTS;
+  dSel.innerHTML=dl.map(d=>`<option>${esc(d)}</option>`).join('');
+  dSel.value=(it&&it.dept)||(SQ_DEPTS.includes(sqFilter.dept)?sqFilter.dept:'품질팀');
+  document.getElementById('sqDetail').value=(it&&it.detail)||'';
+  document.getElementById('sqEv').value=(it&&it.ev)||'';
+  document.getElementById('sqCo').value=(it&&it.co)||'';
+  document.getElementById('sqOwner').value=(it&&it.owner)||'';
+  document.getElementById('sqDue').value=(it&&it.due)||'';
+  document.getElementById('sqStatus').value=(it&&it.status)||'미완료';
+  document.getElementById('sqDoneDate').value=(it&&it.doneDate)||'';
+  document.getElementById('sqNote').value=(it&&it.note)||'';
+  document.getElementById('sqMeta').textContent=(it&&it.updatedAt)?`최근 수정 ${fmtTsFull(it.updatedAt)}${it.updatedBy?' · '+it.updatedBy:''}`:'';
+  ['sqDetail','sqEv'].forEach(id=>{const el=document.getElementById(id);el.readOnly=!(canW&&canText);el.style.background=el.readOnly?'var(--gray)':'';});
+  ['sqDept','sqCo','sqOwner','sqDue','sqStatus','sqDoneDate','sqNote'].forEach(id=>{document.getElementById(id).disabled=!canW;});
+  document.getElementById('sqDeleteBtn').style.display=(!isNew&&it&&it.custom&&canW)?'':'none';
+  document.getElementById('sqOverlay').classList.add('open');
+}
+window.openSqEdit=function(id){const it=sqItems().find(x=>x.id===id);if(!it)return;sqEditId=id;sqOpenModal(it,false);};
+function closeSqModal(){document.getElementById('sqOverlay').classList.remove('open');}
+document.getElementById('closeSqModal').addEventListener('click',closeSqModal);
+document.getElementById('cancelSqModal').addEventListener('click',closeSqModal);
+document.getElementById('sqAddBtn').addEventListener('click',()=>{
+  if(!canWrite('sqcheck')){showToast('수정 권한이 없습니다 (품질팀·개발팀·CFT)');return;}
+  sqEditId=null;sqOpenModal(null,true);
+});
+document.getElementById('sqStatus').addEventListener('change',e=>{
+  const dd=document.getElementById('sqDoneDate');
+  if(e.target.value==='완료'){if(!dd.value)dd.value=sqToday();}else dd.value='';
+});
+document.getElementById('saveSqBtn').addEventListener('click',async()=>{
+  if(!canWrite('sqcheck')){showToast('수정 권한이 없습니다');return;}
+  const detail=document.getElementById('sqDetail').value.trim();
+  if(!detail){alert('요구사항 / 조치 항목 내용을 입력해주세요.');return;}
+  const status=document.getElementById('sqStatus').value;
+  const patch={
+    dept:document.getElementById('sqDept').value,co:document.getElementById('sqCo').value.trim(),
+    owner:document.getElementById('sqOwner').value.trim(),due:document.getElementById('sqDue').value,
+    status,doneDate:status==='완료'?(document.getElementById('sqDoneDate').value||sqToday()):'',
+    note:document.getElementById('sqNote').value.trim()
+  };
+  let id=sqEditId;
+  if(!id){
+    const src=document.getElementById('sqSrc').value;
+    id='u'+genId();
+    Object.assign(patch,{custom:true,src,sq:src==='k'?(document.getElementById('sqSqTxt').value.trim()||'-'):document.getElementById('sqSqSel').value,
+      detail,ev:document.getElementById('sqEv').value.trim(),createdAt:Date.now(),createdBy:currentUser?currentUser.name:''});
+    if(src==='k')patch.group='추가 항목';
+  }else{
+    const cur=sqItems().find(x=>x.id===id);
+    const ev=document.getElementById('sqEv').value.trim();
+    if(cur&&!document.getElementById('sqDetail').readOnly){if(detail!==(cur.detail||''))patch.detail=detail;if(ev!==(cur.ev||''))patch.ev=ev;}
+  }
+  if(await sqSave(id,patch))closeSqModal();
+});
+document.getElementById('sqDeleteBtn').addEventListener('click',async()=>{
+  const it=sqItems().find(x=>x.id===sqEditId);if(!it||!it.custom)return;
+  if(!canWrite('sqcheck')){showToast('수정 권한이 없습니다');return;}
+  if(!await confirmModal('추가한 이 항목을 삭제하시겠습니까?'))return;
+  setSyncStatus('pend');await set(ref(db,'sqCheck/'+it.id),null);setSyncStatus('ok');closeSqModal();showToast('삭제되었습니다');
+});
+
+// 엑셀 내보내기
+document.getElementById('sqExportBtn').addEventListener('click',()=>{
+  const all=sqItems();if(!all.length){alert('내보낼 데이터가 없습니다.');return;}
+  const t=sqToday();
+  const rows=all.map((it,i)=>({'No':i+1,'구분':it.src==='k'?'KIL ASSY 조치항목':'공통 요구사항','분류':it.src==='k'?it.group:((SQ_CATS.find(c=>c[0]===it.catKey)||[])[1]||''),
+    'SQ항목':it.sq||'','항목':it.title||'','요구사항/조치 항목':it.detail||'','점검항목/증빙':it.ev||'','중요도':it.imp||'',
+    '담당부서':it.dept||'','협조부서':it.co||'','담당자':it.owner||'','목표일':it.due||'','진행상태':it.status,'완료일':it.doneDate||'',
+    '기한초과':sqIsOver(it,t)?'Y':'','결과/비고':it.note||'','최근수정':it.updatedAt?fmtTsFull(it.updatedAt):'','수정자':it.updatedBy||''}));
+  const mk=(name,list)=>{const s=sqStat(list);return {'구분':name,'전체':s.total,'대상(해당없음 제외)':s.target,'완료':s.done,'진행중':s.wip,'미완료':s.todo,'해당없음':s.na,'기한초과':s.over,'완료율(%)':s.rate};};
+  const sum=[mk('전체',all),...SQ_DEPTS.map(d=>mk(d,all.filter(it=>it.dept===d))),{},...SQ_CATS.map(([k,n])=>mk(n,all.filter(it=>it.catKey===k))),mk('KIL ASSY 조치항목',all.filter(it=>it.src==='k'))];
+  const wb=XLSX.utils.book_new();
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(sum),'현황 요약');
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(rows),'체크리스트');
+  SQ_DEPTS.forEach(d=>{const r=rows.filter(x=>x['담당부서']===d);if(r.length)XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(r),d.replace(/[\\\/\?\*\[\]:]/g,''));});
+  XLSX.writeFile(wb,`SQ_전기조립_체크리스트_${t}.xlsx`);
+  showToast('엑셀 파일 다운로드 ✓');
+});
+
+// ━━━━━━━━━━━━━━━━━
 // 회원/관리자 인증 + 승인 + 개인 업무일지
 // ━━━━━━━━━━━━━━━━━
 const USER_KEY='qms_current_user';
@@ -3018,8 +3519,9 @@ function loadSavedUser(){try{let u=localStorage.getItem(USER_KEY)||sessionStorag
 currentUser=loadSavedUser();
 function isApproved(u){return !!(u&&(u.isAdmin||u.approved||isAdminCode(u.code)));}
 function isAdminUser(u){return !!(u&&(u.isAdmin||isAdminCode(u.code)));}
-// 팀 권한: 품질팀=전체 읽기/쓰기, 개발팀=제품정보·업무일지만 쓰기(나머지 열람), 관리자=전체
-const TEAM_LABEL={quality:'품질팀',dev:'개발팀'};
+// 팀 권한: 품질팀=전체 읽기/쓰기, 개발팀=제품정보·업무일지·이관이력 쓰기(나머지 열람), CFT=업무일지 쓰기(나머지 열람), 관리자=전체
+// SQ 전기조립 체크리스트(sqcheck)는 품질팀·개발팀·CFT 모두 쓰기 가능
+const TEAM_LABEL={quality:'품질팀',dev:'개발팀',cft:'CFT'};
 function userTeam(u){return (u&&isAdminCode(u.code))?'quality':((u&&u.team)||'dev');}
 // area: 'products','journal','dashboard','scheduler','meeting','history','slc' 등. 쓰기 가능 여부
 function canWrite(area){
@@ -3027,7 +3529,10 @@ function canWrite(area){
   if(area==='report')return canViewReport();     // 일일업무보고: 품질팀/관리자만 작성
   if(area==='request')return !!u;                 // 업무요청: 로그인한 누구나 작성
   if(isAdminUser(u))return true;
-  if(userTeam(u)==='quality')return true;       // 품질팀 전체 쓰기
+  const tm=userTeam(u);
+  if(tm==='quality')return true;                  // 품질팀 전체 쓰기
+  if(area==='sqcheck')return tm==='dev'||tm==='cft'; // SQ 체크리스트: 품질·개발·CFT
+  if(tm==='cft')return area==='journal';          // CFT: 업무일지 (그 외 열람)
   return area==='products'||area==='journal'||area==='transfer';    // 개발팀: 제품정보·업무일지·이관이력
 }
 // 일일업무보고 열람/작성 권한: 품질팀 + 관리자 (개발팀은 탭 자체가 숨겨짐)
@@ -3158,7 +3663,7 @@ function renderAdminPanel(){
   list.innerHTML=arr.map(u=>`<div class="admin-user-row">
     <div><div class="au-name">${esc(u.name||'-')} ${u.approved?'<span style="font-size:10px;color:var(--green)">● 승인됨</span>':'<span style="font-size:10px;color:var(--orange)">● 대기</span>'}</div><div class="au-code">${esc(u.code)}</div></div>
     <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
-      <select class="filter-sel" style="min-width:88px;font-size:12px" onchange="setUserTeam('${u.code}',this.value)"><option value="quality"${(u.team==='quality')?' selected':''}>품질팀</option><option value="dev"${(u.team!=='quality')?' selected':''}>개발팀</option></select>
+      <select class="filter-sel" style="min-width:88px;font-size:12px" onchange="setUserTeam('${u.code}',this.value)"><option value="quality"${(u.team==='quality')?' selected':''}>품질팀</option><option value="dev"${(u.team!=='quality'&&u.team!=='cft')?' selected':''}>개발팀</option><option value="cft"${(u.team==='cft')?' selected':''}>CFT</option></select>
       <div class="row-actions"><button class="btn btn-ghost btn-sm" onclick="editUserName('${u.code}')" title="이름 수정">✏️</button>${u.approved?`<button class="btn btn-ghost btn-sm" onclick="setApprove('${u.code}',false)">승인취소</button>`:`<button class="btn btn-primary btn-sm" onclick="setApprove('${u.code}',true)">승인</button>`}<button class="btn btn-danger btn-sm" onclick="delUser('${u.code}')">🗑</button></div>
     </div>
   </div>`).join('');
@@ -3167,7 +3672,7 @@ window.setUserTeam=async function(code,team){setSyncStatus('pend');await update(
 
 // 권한에 따라 쓰기 UI 표시/숨김 (개발팀: 제품정보·업무일지만 쓰기)
 function applyPermissions(){
-  const map={openAddBtn:'scheduler',addFromDetailBtn:'scheduler',newMeetingBtn:'meeting',addHistoryBtn:'history',excelImportBtn:'history',slcAddBtn:'slc',addProductBtn:'products',journalAddBtn:'journal',reportAddBtn:'report',transferAddBtn:'transfer',requestAddBtn:'request'};
+  const map={openAddBtn:'scheduler',addFromDetailBtn:'scheduler',newMeetingBtn:'meeting',addHistoryBtn:'history',excelImportBtn:'history',slcAddBtn:'slc',addProductBtn:'products',journalAddBtn:'journal',reportAddBtn:'report',transferAddBtn:'transfer',requestAddBtn:'request',sqAddBtn:'sqcheck'};
   Object.entries(map).forEach(([id,area])=>{const el=document.getElementById(id);if(el)el.style.display=canWrite(area)?'':'none';});
   // 일일업무보고 탭: 품질팀/관리자만 노출, 개발팀·비로그인은 완전히 숨김
   const canRep=canViewReport();
@@ -3189,6 +3694,9 @@ function applyPermissions(){
   document.body.classList.toggle('ro-slc',!canWrite('slc'));
   document.body.classList.toggle('ro-meeting',!canWrite('meeting'));
   document.body.classList.toggle('ro-scheduler',!canWrite('scheduler'));
+  document.body.classList.toggle('ro-products',!canWrite('products'));
+  document.body.classList.toggle('ro-sqcheck',!canWrite('sqcheck'));
+  if(typeof renderSqCheck==='function')renderSqCheck();
   // 팀 배지 표시
   const tb=document.getElementById('teamBadge');
   if(tb){if(currentUser){tb.textContent=TEAM_LABEL[userTeam(currentUser)]||'';tb.style.display='';}else tb.style.display='none';}
@@ -3515,7 +4023,7 @@ function clearTransferForm(){
 function openTransferModal(){document.getElementById('transferOverlay').classList.add('open');}
 function closeTransferModal(){document.getElementById('transferOverlay').classList.remove('open');}
 document.getElementById('transferSearch').addEventListener('input',renderTransfers);
-document.getElementById('transferAddBtn').addEventListener('click',()=>{if(!canWrite('transfer')){showToast('열람 권한만 있습니다 (개발팀)');return;}editingTransferId=null;document.getElementById('transferModalTitle').textContent='이관 등록';clearTransferForm();openTransferModal();});
+document.getElementById('transferAddBtn').addEventListener('click',()=>{if(!canWrite('transfer')){showToast('열람 권한만 있습니다');return;}editingTransferId=null;document.getElementById('transferModalTitle').textContent='이관 등록';clearTransferForm();openTransferModal();});
 document.getElementById('closeTransferModal').addEventListener('click',closeTransferModal);
 document.getElementById('cancelTransferModal').addEventListener('click',closeTransferModal);
 document.getElementById('tInternal').addEventListener('change',function(){document.getElementById('tVendorWrap').style.display=this.checked?'none':'';});
@@ -3524,7 +4032,7 @@ document.getElementById('tProductSearch').addEventListener('input',function(){do
 document.getElementById('tProductSearch').addEventListener('blur',function(){setTimeout(()=>{document.getElementById('tProductList').style.display='none';},150);});
 window.editTransfer=function(id){
   const t=transferData.find(x=>x.id===id);if(!t)return;
-  if(!canWrite('transfer')){showToast('열람 권한만 있습니다 (개발팀)');return;}
+  if(!canWrite('transfer')){showToast('열람 권한만 있습니다');return;}
   editingTransferId=id;document.getElementById('transferModalTitle').textContent='이관 수정';
   const p=productsData.find(x=>x.id===t.productId);
   document.getElementById('tProductId').value=t.productId||'';
@@ -3539,7 +4047,7 @@ window.editTransfer=function(id){
   document.getElementById('transferOverlay').classList.add('open');
 };
 document.getElementById('saveTransferBtn').addEventListener('click',async()=>{
-  if(!canWrite('transfer')){showToast('열람 권한만 있습니다 (개발팀)');return;}
+  if(!canWrite('transfer')){showToast('열람 권한만 있습니다');return;}
   const partNo=document.getElementById('tPartNo').value.trim(),partName=document.getElementById('tPartName').value.trim();
   if(!partNo&&!partName){alert('P/N 또는 품명을 입력해주세요.');return;}
   const internal=document.getElementById('tInternal').checked;
@@ -3609,7 +4117,7 @@ function renderRequests(){
 }
 function fillAssignees(sel){
   const s=document.getElementById('rqAssignee');const cur=sel||s.value;
-  s.innerHTML='<option value="">— 담당자 선택 —</option>'+memberList().map(m=>`<option value="${m.code}">${esc(m.name)} (${m.team==='quality'?'품질':'개발'})</option>`).join('');
+  s.innerHTML='<option value="">— 담당자 선택 —</option>'+memberList().map(m=>`<option value="${m.code}">${esc(m.name)} (${m.team==='quality'?'품질':m.team==='cft'?'CFT':'개발'})</option>`).join('');
   s.value=cur||'';
 }
 // 제품 검색 콤보 (업무요청)
@@ -3980,13 +4488,14 @@ function renderEcoEditList(){
 window.editEco=function(i){editingEcoIdx=i;const e=ecoEditArr[i];document.getElementById('ecoModalTitle').textContent='ECO 변경 수정';document.getElementById('ecoNo').value=e.ecoNo||'';document.getElementById('ecoDate').value=e.date||'';document.getElementById('ecoApprover').value=e.approver||'';document.getElementById('ecoContent').value=e.content||'';ecoDrawingTmp=e.drawing||null;renderEcoDrawing();document.getElementById('ecoOverlay').classList.add('open');};
 window.removeEco=function(i){ecoEditArr.splice(i,1);renderEcoEditList();};
 
-document.getElementById('addProductBtn').addEventListener('click',()=>{editingProductId=null;document.getElementById('productModalTitle').textContent='제품 등록';clearProductForm();document.getElementById('productOverlay').classList.add('open');});
+document.getElementById('addProductBtn').addEventListener('click',()=>{if(!canWrite('products')){showToast('열람 권한만 있습니다');return;}editingProductId=null;document.getElementById('productModalTitle').textContent='제품 등록';clearProductForm();document.getElementById('productOverlay').classList.add('open');});
 document.getElementById('closeProductModal').addEventListener('click',()=>document.getElementById('productOverlay').classList.remove('open'));
 document.getElementById('cancelProductModal').addEventListener('click',()=>document.getElementById('productOverlay').classList.remove('open'));
 document.getElementById('pDocBtn').addEventListener('click',()=>document.getElementById('pDocInput').click());
 document.getElementById('pDocInput').addEventListener('change',e=>{Array.from(e.target.files).forEach(f=>uploadDocFile(f,d=>{productDocs.push(d);renderProductDocs();}));e.target.value='';});
 
 window.editProduct=function(id){
+  if(!canWrite('products')){showToast('열람 권한만 있습니다');return;}
   const p=productsData.find(x=>x.id===id);if(!p)return;
   editingProductId=id;document.getElementById('productModalTitle').textContent='제품 수정';
   document.getElementById('pPartNo').value=p.partNo||'';document.getElementById('pPartName').value=p.partName||'';document.getElementById('pCarType').value=p.carType||'';
@@ -3998,6 +4507,7 @@ window.editProduct=function(id){
   document.getElementById('productOverlay').classList.add('open');
 };
 document.getElementById('saveProductBtn').addEventListener('click',async()=>{
+  if(!canWrite('products')){showToast('열람 권한만 있습니다');return;}
   const partNo=document.getElementById('pPartNo').value.trim();
   if(!partNo){alert('P/N을 입력해주세요.');return;}
   const existing=editingProductId?productsData.find(x=>x.id===editingProductId):null;
@@ -4050,7 +4560,7 @@ async function syncProductsToSlc(){
   }
   showToast(missing.length+'개 제품을 SLC에 자동 등록했습니다');
 }
-window.delProduct=async function(id){if(!await confirmModal('이 제품 정보를 삭제하시겠습니까?'))return;setSyncStatus('pend');await set(ref(db,'products/'+id),null);setSyncStatus('ok');showToast('삭제되었습니다');};
+window.delProduct=async function(id){if(!canWrite('products')){showToast('열람 권한만 있습니다');return;}if(!await confirmModal('이 제품 정보를 삭제하시겠습니까?'))return;setSyncStatus('pend');await set(ref(db,'products/'+id),null);setSyncStatus('ok');showToast('삭제되었습니다');};
 
 // ── ECO 입력 모달
 function renderEcoDrawing(){document.getElementById('ecoDrawingArea').innerHTML=ecoDrawingTmp?`<div style="display:flex;align-items:center;gap:10px">${drawingThumb(ecoDrawingTmp)}<span style="font-size:12px;color:var(--text2)">${esc(ecoDrawingTmp.name)||''}</span><button type="button" class="btn btn-danger btn-sm" onclick="removeEcoDrawing()">삭제</button></div>`:'<span style="color:var(--text3);font-size:12px">첨부된 도면 없음</span>';}
